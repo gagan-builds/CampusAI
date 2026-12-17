@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "FAQ-001",
+    "category": "Admissions",
+    "topic": "Admission Process",
+    "question": "How can I apply for admission?",
+    "alternative_questions": [
+      "What is the admission procedure?",
+      "How do I submit an application for admission?",
+      "Steps to apply to this college"
+    ],
+    "answer": "You can apply for admission to Greenfield Institute of Technology & Management (Sample Campus) online through our Admissions Portal or offline at the Admission Cell. Fill out the application form, upload scanned academic transcripts and ID proof, pay the sample application fee of INR 1,000, and track your merit/counseling status online.",
+    "keywords": ["apply", "admission", "application", "portal", "procedure", "form"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-002",
+    "category": "Admissions",
+    "topic": "Admission Deadline",
+    "question": "What is the last date to apply for admission?",
+    "alternative_questions": [
+      "When do admissions close?",
+      "Admission application deadline",
+      "Closing date for submitting admission forms"
+    ],
+    "answer": "For the 2025-26 academic cycle (sample demonstration data), online admission applications close on June 30 for B.Tech and BBA programs, and July 20 for MBA and M.Tech programs. Late applications may be considered against vacant seats with prior approval.",
+    "keywords": ["last date", "deadline", "admissions close", "closing date"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-003",
+    "category": "Admissions",
+    "topic": "Required Documents",
+    "question": "What documents are required during admission?",
+    "alternative_questions": [
+      "Which certificates do I need for admission?",
+      "Checklist of documents for college admission",
+      "Documents needed for verification"
+    ],
+    "answer": "During admission counseling and document verification (sample data), applicants must bring original and two photocopy sets of: 10th and 12th mark sheets, Transfer Certificate (TC), Migration Certificate, Entrance Exam Rank Card, Aadhaar/Photo ID, 6 passport-size photographs, and Caste/Income Certificate if applicable.",
+    "keywords": ["documents", "certificates", "verification", "mark sheet", "transfer certificate"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-004",
+    "category": "Admissions",
+    "topic": "Entrance Exams",
+    "question": "Which entrance exams are accepted for admission?",
+    "alternative_questions": [
+      "Do you accept JEE Main or CET scores?",
+      "Entrance tests valid for admission",
+      "Is there an entrance test for admission?"
+    ],
+    "answer": "For B.Tech admissions (sample data), the institute accepts JEE Main, State CET, or the campus Entrance Test (GITM-ET). For MBA, CAT, MAT, CMAT, or PGCET scores are accepted, while M.Tech admissions consider GATE and PGCET scores. BBA and BCA admissions are merit-based on 10+2 marks.",
+    "keywords": ["entrance exam", "JEE", "CET", "GATE", "CAT", "MAT"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-005",
+    "category": "Admissions",
+    "topic": "Lateral Entry",
+    "question": "Is lateral entry admission available for diploma holders?",
+    "alternative_questions": [
+      "Can diploma students join B.Tech directly in second year?",
+      "Direct second year B.Tech admission process",
+      "Lateral entry eligibility and process"
+    ],
+    "answer": "Yes, diploma holders in engineering can apply for Lateral Entry admission directly into the 2nd year (3rd semester) of B.Tech programs (sample data). Candidates need at least 45% aggregate in a recognized 3-year engineering diploma and a valid lateral entry CET rank.",
+    "keywords": ["lateral entry", "diploma", "second year", "direct admission"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-006",
+    "category": "Admissions",
+    "topic": "Management Quota",
+    "question": "Does the college offer management quota seats?",
+    "alternative_questions": [
+      "How to apply under management quota?",
+      "Are there direct admission seats without entrance rank?",
+      "Management seat availability"
+    ],
+    "answer": "Yes, up to 20% of sanctioned intake in select undergraduate and postgraduate programs is reserved under the institutional/management quota as per sample regulatory norms. Applicants must still meet minimum academic eligibility criteria and appear for a personal interview.",
+    "keywords": ["management quota", "direct seats", "institutional quota"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-007",
+    "category": "Admissions",
+    "topic": "Admission Cancellation",
+    "question": "What is the admission cancellation and fee refund policy?",
+    "alternative_questions": [
+      "Can I cancel my admission and get a refund?",
+      "How does fee refund work after withdrawal?",
+      "Withdrawal of admission rules"
+    ],
+    "answer": "Under our sample refund policy aligned with UGC/AICTE guidelines, students withdrawing before the start of classes receive a full tuition refund after deducting a INR 1,000 processing fee. Partial pro-rata refunds apply within 30 days of seat allotment; no tuition refund is issued after 30 days.",
+    "keywords": ["cancellation", "refund", "withdraw", "admission cancel"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-008",
+    "category": "Admissions",
+    "topic": "Application Status",
+    "question": "How can I check my admission application status?",
+    "alternative_questions": [
+      "Where do I track my admission form?",
+      "How do I know if my admission is confirmed?",
+      "Check admission merit list status"
+    ],
+    "answer": "You can track your application status anytime by logging into the Admissions Portal with your registered email and Application ID. Merit list updates and seat allotment letters are also sent via SMS and registered email.",
+    "keywords": ["status", "track", "application id", "confirmed", "merit list"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-009",
+    "category": "Courses",
+    "topic": "Available Courses",
+    "question": "What courses are available?",
+    "alternative_questions": [
+      "Which programs does the college offer?",
+      "List of undergraduate and postgraduate courses",
+      "What degrees can I study here?"
+    ],
+    "answer": "Greenfield Institute of Technology & Management (Sample Campus) offers undergraduate programs including B.Tech (CSE, ISE, AI & ML, ECE, Mechanical, Civil), BBA, and BCA, along with postgraduate programs including M.Tech, MBA, and MCA.",
+    "keywords": ["courses", "programs", "degrees", "B.Tech", "BBA", "MBA", "BCA", "MCA", "M.Tech"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-010",
+    "category": "Courses",
+    "topic": "B.Tech",
+    "question": "Tell me about B.Tech.",
+    "alternative_questions": [
+      "What is the B.Tech program?",
+      "Details about Bachelor of Technology course",
+      "Overview of B.Tech engineering degree"
+    ],
+    "answer": "B.Tech (Bachelor of Technology) is our flagship four-year full-time undergraduate engineering program (sample data). It is offered across six specializations: Computer Science & Engineering, Information Science & Engineering, Artificial Intelligence & Machine Learning, Electronics & Communication, Mechanical Engineering, and Civil Engineering.",
+    "keywords": ["B.Tech", "engineering", "undergraduate", "bachelor of technology"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-011",
+    "category": "Courses",
+    "topic": "B.Tech",
+    "question": "What is the duration of B.Tech?",
+    "alternative_questions": [
+      "How many years is the B.Tech course?",
+      "B.Tech course duration",
+      "How long does B.Tech take to complete?"
+    ],
+    "answer": "The duration of the B.Tech program is four years, divided into eight semesters (sample data). For lateral-entry diploma students joining directly in the second year, the duration is three years (six semesters).",
+    "keywords": ["B.Tech", "duration", "four years", "semesters", "how long"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-012",
+    "category": "Courses",
+    "topic": "BBA",
+    "question": "Tell me about BBA.",
+    "alternative_questions": [
+      "What is the BBA program details?",
+      "Information about Bachelor of Business Administration",
+      "What is the duration of BBA?"
+    ],
+    "answer": "BBA (Bachelor of Business Administration) is a three-year undergraduate management program spread across six semesters (sample data). It covers Finance, Marketing, Human Resources, Business Analytics, and Entrepreneurship with a mandatory summer internship.",
+    "keywords": ["BBA", "business administration", "management", "three years", "duration"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-013",
+    "category": "Courses",
+    "topic": "MBA",
+    "question": "Tell me about MBA.",
+    "alternative_questions": [
+      "What are the MBA specializations and duration?",
+      "Details about Master of Business Administration",
+      "How long is the MBA program?"
+    ],
+    "answer": "MBA (Master of Business Administration) is a two-year postgraduate program divided into four semesters (sample data). Students can choose dual specializations in Finance, Marketing, HR, Operations, or Business Analytics along with industry case studies and a corporate internship.",
+    "keywords": ["MBA", "postgraduate", "master", "specializations", "two years", "duration"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-014",
+    "category": "Courses",
+    "topic": "BCA",
+    "question": "Tell me about BCA.",
+    "alternative_questions": [
+      "Does the college offer BCA?",
+      "Details and duration of Bachelor of Computer Applications",
+      "What is covered in BCA?"
+    ],
+    "answer": "BCA (Bachelor of Computer Applications) is a three-year undergraduate program focused on software development, database systems, web technologies, cloud computing, and Python/Java programming (sample data). Its duration is six semesters.",
+    "keywords": ["BCA", "computer applications", "programming", "three years", "duration"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-015",
+    "category": "Courses",
+    "topic": "M.Tech",
+    "question": "Tell me about M.Tech.",
+    "alternative_questions": [
+      "What M.Tech specializations are offered?",
+      "Postgraduate engineering M.Tech details",
+      "What is the duration of M.Tech?"
+    ],
+    "answer": "M.Tech (Master of Technology) is a two-year (four-semester) postgraduate engineering program (sample data). Specializations include Computer Science & Engineering, Data Science, VLSI & Embedded Systems, and Structural Engineering, featuring a dedicated final-year research thesis.",
+    "keywords": ["M.Tech", "postgraduate", "engineering", "research", "two years", "duration"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-016",
+    "category": "Courses",
+    "topic": "MCA",
+    "question": "Tell me about MCA.",
+    "alternative_questions": [
+      "Does the college offer MCA?",
+      "Master of Computer Applications duration and syllabus",
+      "What is the MCA course structure?"
+    ],
+    "answer": "MCA (Master of Computer Applications) is a two-year (four-semester) postgraduate computing degree (sample data). The curriculum emphasizes full-stack software engineering, artificial intelligence, cybersecurity, and enterprise cloud architecture.",
+    "keywords": ["MCA", "computer applications", "postgraduate", "two years", "duration"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-017",
+    "category": "Departments",
+    "topic": "Engineering Departments",
+    "question": "What engineering departments exist in the college?",
+    "alternative_questions": [
+      "List of academic departments",
+      "Which engineering branches are available?",
+      "Departments in the institute"
+    ],
+    "answer": "Our sample campus houses seven major academic departments: Computer Science & Engineering (CSE), Information Science & Engineering (ISE), Artificial Intelligence & Machine Learning (AIML), Electronics & Communication (ECE), Mechanical Engineering, Civil Engineering, and Management Studies.",
+    "keywords": ["departments", "branches", "CSE", "ISE", "ECE", "Mechanical", "Civil"],
+    "source": "Sample Academic Catalog 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-018",
+    "category": "Departments",
+    "topic": "ISE Department",
+    "question": "Tell me about the Information Science and Engineering department.",
+    "alternative_questions": [
+      "What does the ISE department offer?",
+      "Information Science department facilities and intake",
+      "Details about B.Tech ISE"
+    ],
+    "answer": "The Department of Information Science & Engineering (ISE) has a sample annual intake of 120 students. It features specialized labs for Natural Language Processing, Data Mining, Full-Stack Web Development, and Cloud Computing, with strong industry project mentorship.",
+    "keywords": ["ISE", "information science", "department", "labs", "intake"],
+    "source": "Sample Department Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-019",
+    "category": "Departments",
+    "topic": "CSE Department",
+    "question": "Tell me about the Computer Science and Engineering department.",
+    "alternative_questions": [
+      "What facilities are in the CSE department?",
+      "Details about CSE branch",
+      "Computer Science department overview"
+    ],
+    "answer": "The Computer Science & Engineering (CSE) department has a sample intake of 180 students and focuses on algorithms, distributed systems, cybersecurity, and machine intelligence. Students have access to 24/7 high-performance GPU computing labs.",
+    "keywords": ["CSE", "computer science", "department", "GPU", "intake"],
+    "source": "Sample Department Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-020",
+    "category": "Departments",
+    "topic": "AI & ML Department",
+    "question": "Tell me about the AI and Machine Learning department.",
+    "alternative_questions": [
+      "Is there an AI and Data Science department?",
+      "Details about AIML branch",
+      "Artificial Intelligence engineering department"
+    ],
+    "answer": "The Department of Artificial Intelligence & Machine Learning (AIML) offers an intake of 60 students (sample data). Its curriculum covers deep learning, computer vision, NLP, robotics, and reinforcement learning supported by a dedicated AI Innovation Center.",
+    "keywords": ["AI", "ML", "AIML", "artificial intelligence", "machine learning", "department"],
+    "source": "Sample Department Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-021",
+    "category": "Departments",
+    "topic": "ECE Department",
+    "question": "Tell me about the Electronics and Communication department.",
+    "alternative_questions": [
+      "What labs are in ECE?",
+      "Details about Electronics and Communication Engineering",
+      "ECE department overview"
+    ],
+    "answer": "The Electronics & Communication Engineering (ECE) department has a sample intake of 120 students and maintains VLSI Design, IoT, Embedded Systems, Signal Processing, and Robotics laboratories in partnership with semiconductor companies.",
+    "keywords": ["ECE", "electronics", "communication", "VLSI", "IoT", "embedded"],
+    "source": "Sample Department Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-022",
+    "category": "Departments",
+    "topic": "Mechanical Department",
+    "question": "Tell me about the Mechanical Engineering department.",
+    "alternative_questions": [
+      "Mechanical department labs and facilities",
+      "What does Mechanical Engineering cover?",
+      "Details about Mech branch"
+    ],
+    "answer": "The Mechanical Engineering department has a sample intake of 60 students and includes CAD/CAM, CNC Machining, Robotics & Mechatronics, Fluid Mechanics, and Thermal Engineering workshops.",
+    "keywords": ["mechanical", "CAD", "CAM", "CNC", "robotics", "department"],
+    "source": "Sample Department Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-023",
+    "category": "Departments",
+    "topic": "Civil Department",
+    "question": "Tell me about the Civil Engineering department.",
+    "alternative_questions": [
+      "Civil Engineering department overview",
+      "What laboratories exist in Civil branch?",
+      "Details about Civil Engineering"
+    ],
+    "answer": "The Civil Engineering department has a sample intake of 60 students and is equipped with Structural Testing, Geotechnical, Environmental Engineering, Surveying, and Smart Concrete Material laboratories.",
+    "keywords": ["civil", "structural", "geotechnical", "surveying", "department"],
+    "source": "Sample Department Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-024",
+    "category": "Departments",
+    "topic": "Branch Change",
+    "question": "Can students change their branch or department after the first year?",
+    "alternative_questions": [
+      "Is branch change allowed after 1st year B.Tech?",
+      "How do I switch my engineering department?",
+      "Rules for department transfer in second year"
+    ],
+    "answer": "Yes, B.Tech students can apply for a branch change at the end of the first year (after Semester 2 results) based on CGPA merit and seat availability in the target department, subject to a minimum CGPA of 8.0 and zero backlogs (sample academic policy).",
+    "keywords": ["branch change", "department transfer", "switch branch", "CGPA"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-025",
+    "category": "Fee structure",
+    "topic": "B.Tech Fees",
+    "question": "What is the fee structure for B.Tech?",
+    "alternative_questions": [
+      "How much are B.Tech tuition fees per year?",
+      "Annual fees for engineering courses",
+      "Cost of studying B.Tech"
+    ],
+    "answer": "For B.Tech programs (sample demonstration figures), the annual tuition fee is INR 1,45,000 for CET/merit quota seats and INR 2,10,000 for institutional quota seats, excluding hostel and examination charges.",
+    "keywords": ["B.Tech", "fees", "fee structure", "tuition", "cost", "annual"],
+    "source": "Sample Fee Schedule 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-026",
+    "category": "Fee structure",
+    "topic": "BBA and BCA Fees",
+    "question": "What is the fee structure for BBA and BCA?",
+    "alternative_questions": [
+      "How much does BBA or BCA cost per year?",
+      "Annual fees for BBA and BCA",
+      "Tuition fee for undergraduate management and computing"
+    ],
+    "answer": "Under the sample fee schedule, the annual tuition fee for BBA is INR 75,000 per year and for BCA is INR 80,000 per year, payable semester-wise or annually.",
+    "keywords": ["BBA", "BCA", "fees", "fee structure", "tuition"],
+    "source": "Sample Fee Schedule 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-027",
+    "category": "Fee structure",
+    "topic": "MBA and M.Tech Fees",
+    "question": "What is the fee structure for MBA and M.Tech?",
+    "alternative_questions": [
+      "Postgraduate tuition fees for MBA and MCA",
+      "How much does MBA cost?",
+      "M.Tech annual fees"
+    ],
+    "answer": "In the sample fee structure, annual tuition fees are INR 1,60,000 for MBA, INR 1,10,000 for M.Tech, and INR 1,05,000 for MCA, inclusive of library and lab access.",
+    "keywords": ["MBA", "M.Tech", "MCA", "fees", "postgraduate", "tuition"],
+    "source": "Sample Fee Schedule 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-028",
+    "category": "Fee structure",
+    "topic": "Hostel Fees",
+    "question": "What are the hostel and mess fees?",
+    "alternative_questions": [
+      "How much does the hostel cost per year?",
+      "Hostel accommodation charges and food fees",
+      "Room rent in college hostel"
+    ],
+    "answer": "Sample annual hostel fees are INR 68,000 for a triple-sharing non-AC room, INR 85,000 for a twin-sharing non-AC room, and INR 1,10,000 for a twin-sharing AC room. Mess charges are INR 42,000 per year (vegetarian & non-vegetarian options), plus a refundable INR 10,000 security deposit.",
+    "keywords": ["hostel fees", "mess fees", "room rent", "accommodation cost"],
+    "source": "Sample Fee Schedule 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-029",
+    "category": "Fee structure",
+    "topic": "Payment Modes",
+    "question": "What payment modes are accepted for fee payment?",
+    "alternative_questions": [
+      "Can I pay college fees online via UPI or card?",
+      "How to pay semester fees?",
+      "Accepted payment methods for fees"
+    ],
+    "answer": "Fees can be paid online through the Student ERP Portal using UPI, Net Banking, Debit/Credit Cards, or NEFT/RTGS. Demand Drafts (DD) are also accepted at the Accounts Office. Cash payments above INR 10,000 are not accepted.",
+    "keywords": ["payment", "UPI", "online fee", "net banking", "DD", "pay fees"],
+    "source": "Sample Accounts Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-030",
+    "category": "Fee structure",
+    "topic": "Fee Installments",
+    "question": "Can I pay the annual college fees in installments?",
+    "alternative_questions": [
+      "Is semester-wise fee payment allowed?",
+      "Are fee installments available?",
+      "Can tuition be paid in two parts?"
+    ],
+    "answer": "Yes, students may opt for semester-wise payment (two equal installments per academic year) upon submitting an installment request in the Student Portal before the due date (sample accounts policy).",
+    "keywords": ["installments", "semester-wise", "two parts", "fee payment"],
+    "source": "Sample Accounts Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-031",
+    "category": "Fee structure",
+    "topic": "Late Fee",
+    "question": "Is there a late fine for delayed fee payment?",
+    "alternative_questions": [
+      "What happens if I miss the fee payment deadline?",
+      "Penalty for late tuition fee submission",
+      "Late fee charges"
+    ],
+    "answer": "A nominal late fee of INR 100 per day (capped at INR 3,000 per semester) applies after the 15-day grace period following the due date (sample policy). Students facing genuine financial hardship can apply to the Dean of Student Welfare for a fee extension.",
+    "keywords": ["late fee", "fine", "penalty", "deadline", "grace period"],
+    "source": "Sample Accounts Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-032",
+    "category": "Fee structure",
+    "topic": "Education Loan",
+    "question": "Does the college assist with bank education loans?",
+    "alternative_questions": [
+      "Can I get a bonafide certificate for an education loan?",
+      "Bank loan assistance for tuition fees",
+      "How to apply for student loan?"
+    ],
+    "answer": "Yes, the Accounts Office issues official fee structure estimates and Bonafide Certificates within 24 hours to support student education loan applications through nationalized and private banks as well as the Vidya Lakshmi portal (sample data).",
+    "keywords": ["education loan", "bank loan", "bonafide", "Vidya Lakshmi"],
+    "source": "Sample Accounts Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-033",
+    "category": "Scholarships",
+    "topic": "Available Scholarships",
+    "question": "What scholarships are available?",
+    "alternative_questions": [
+      "Does the college provide scholarships?",
+      "List of scholarships for students",
+      "Financial aid and fee waivers"
+    ],
+    "answer": "Greenfield Institute of Technology & Management (Sample Campus) offers Merit Scholarships, Economically Weaker Section (EWS) Fee Waivers, Sports & Cultural Excellence Scholarships, and Single-Parent/Sibling Tuition Concessions, in addition to facilitating State and Central Government scholarship portals.",
+    "keywords": ["scholarships", "financial aid", "fee waiver", "concession"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-034",
+    "category": "Scholarships",
+    "topic": "Merit Scholarship",
+    "question": "What are the criteria for the Merit Scholarship?",
+    "alternative_questions": [
+      "How much percentage or CGPA is needed for merit scholarship?",
+      "Academic topper scholarship details",
+      "Tuition waiver for high marks"
+    ],
+    "answer": "Under sample scholarship rules, incoming students scoring above 95% in 10+2 PCM or ranking in the top 5% of JEE/CET receive a 50% first-year tuition waiver, while scores between 90% and 95% receive a 25% waiver. Continuing students maintaining 9.0+ CGPA with no backlogs receive annual merit awards.",
+    "keywords": ["merit scholarship", "CGPA", "percentage", "topper", "waiver"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-035",
+    "category": "Scholarships",
+    "topic": "Government Scholarships",
+    "question": "Does the college support government scholarships like NSP and SSP?",
+    "alternative_questions": [
+      "Can I apply for state or central government scholarships?",
+      "SC/ST/OBC post-matric scholarship verification",
+      "National Scholarship Portal help desk"
+    ],
+    "answer": "Yes, a dedicated Scholarship Cell assists eligible students with National Scholarship Portal (NSP), State Scholarship Portal (SSP), AICTE Pragati (for girls), Saksham (for differently-abled students), and SC/ST/OBC/Minority post-matric scholarships.",
+    "keywords": ["NSP", "SSP", "government scholarship", "Pragati", "SC", "ST", "OBC"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-036",
+    "category": "Scholarships",
+    "topic": "EWS Financial Aid",
+    "question": "Is there financial aid for economically weaker students?",
+    "alternative_questions": [
+      "Fee concession for low income families",
+      "Need-based scholarship availability",
+      "EWS scholarship criteria"
+    ],
+    "answer": "Yes, under the Campus Need-Cum-Merit Grant (sample data), students with an annual family income below INR 3,50,000 and good academic standing are eligible for 25% to 75% tuition fee assistance upon submitting a valid income certificate.",
+    "keywords": ["EWS", "financial aid", "low income", "need-based", "fee concession"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-037",
+    "category": "Scholarships",
+    "topic": "Sports Scholarship",
+    "question": "Are scholarships offered for sports achievements?",
+    "alternative_questions": [
+      "Sports quota fee waiver",
+      "Scholarship for state or national players",
+      "Financial support for athletes"
+    ],
+    "answer": "Yes, students who have represented at the National or State level in recognized sports events are eligible for 25% to 100% tuition fee waivers and free hostel accommodation (sample sports scholarship guidelines), subject to annual sports trials.",
+    "keywords": ["sports scholarship", "athletes", "national", "state level", "quota"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-038",
+    "category": "Scholarships",
+    "topic": "Scholarship Renewal",
+    "question": "How is a scholarship renewed every academic year?",
+    "alternative_questions": [
+      "Conditions to keep my scholarship in 2nd year",
+      "Scholarship continuation rules",
+      "Will my scholarship cancel if I get a backlog?"
+    ],
+    "answer": "To renew institutional scholarships each year (sample policy), students must maintain at least 85% attendance, achieve a minimum CGPA of 8.0 (or 7.5 for need-based grants), clear all subjects in the first attempt, and have no disciplinary record.",
+    "keywords": ["renewal", "continue scholarship", "CGPA", "backlog", "keep scholarship"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-039",
+    "category": "Scholarships",
+    "topic": "Scholarship Application",
+    "question": "How and when do I apply for college scholarships?",
+    "alternative_questions": [
+      "Where is the scholarship application form?",
+      "Deadline to apply for scholarships",
+      "How to submit scholarship documents"
+    ],
+    "answer": "Institutional scholarship applications open every August via the Student ERP Portal. Upload your mark sheets, entrance rank card, and income/achievement certificates before September 15 for committee review (sample timeline).",
+    "keywords": ["apply scholarship", "scholarship form", "deadline", "August", "September"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-040",
+    "category": "Scholarships",
+    "topic": "Sibling Discount",
+    "question": "Is there a sibling or alumni tuition discount?",
+    "alternative_questions": [
+      "Fee concession if my brother or sister studies here",
+      "Alumni ward discount",
+      "Family discount on tuition fees"
+    ],
+    "answer": "Yes, a 10% annual tuition fee concession is offered under the Sibling Concession scheme if two siblings are concurrently enrolled, as well as for children of alumni (sample policy).",
+    "keywords": ["sibling", "brother", "sister", "alumni", "discount", "concession"],
+    "source": "Sample Scholarship Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-041",
+    "category": "Hostel facilities",
+    "topic": "Hostel Overview",
+    "question": "What are the hostel facilities?",
+    "alternative_questions": [
+      "Tell me about campus hostel accommodation",
+      "Are hostels available for boys and girls?",
+      "Amenities provided in the college hostel"
+    ],
+    "answer": "Greenfield Institute (Sample Campus) provides separate on-campus hostels for boys and girls with 24/7 security, biometric entry, high-speed Wi-Fi, study lounges, laundry service, hot water, power backup, indoor games, and an attached dining hall.",
+    "keywords": ["hostel", "facilities", "accommodation", "boys", "girls", "Wi-Fi", "amenities"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-042",
+    "category": "Hostel facilities",
+    "topic": "Hostel Rooms",
+    "question": "What types of hostel rooms are available?",
+    "alternative_questions": [
+      "Are single or AC rooms available in hostel?",
+      "Sharing options in college hostel",
+      "Hostel room furniture details"
+    ],
+    "answer": "Hostels offer twin-sharing and triple-sharing rooms in both AC and Non-AC categories, plus limited single-occupancy rooms for final-year and PG students (sample data). Every student receives a bed, mattress, study table, chair, and lockable wardrobe.",
+    "keywords": ["rooms", "twin sharing", "triple sharing", "AC", "single room", "furniture"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-043",
+    "category": "Hostel facilities",
+    "topic": "Hostel Mess",
+    "question": "How is the hostel mess and food quality?",
+    "alternative_questions": [
+      "Is vegetarian and non-vegetarian food available in hostel?",
+      "Hostel dining timings and menu",
+      "Mess facilities in hostel"
+    ],
+    "answer": "Each hostel block has a hygienic central dining hall serving four meals daily (breakfast, lunch, evening snacks, and dinner). Separate vegetarian and non-vegetarian counters are maintained, and the menu is reviewed monthly by a student mess committee (sample data).",
+    "keywords": ["mess", "food", "dining", "vegetarian", "non-veg", "meals"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-044",
+    "category": "Hostel facilities",
+    "topic": "Hostel Curfew",
+    "question": "What are the hostel curfew timings and outing rules?",
+    "alternative_questions": [
+      "What is the hostel entry closing time?",
+      "Can hostel students go out on weekends?",
+      "Hostel gate timings and leave pass"
+    ],
+    "answer": "Hostel residents are expected back on campus by 9:30 PM on weekdays and 10:00 PM on weekends (sample policy). Overnight or weekend home-leave passes can be requested digitally through the Hostel App with parent approval.",
+    "keywords": ["curfew", "gate timing", "outing", "leave pass", "night time"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-045",
+    "category": "Hostel facilities",
+    "topic": "Hostel Wi-Fi",
+    "question": "Is Wi-Fi available in the hostel?",
+    "alternative_questions": [
+      "Does the hostel have internet connection?",
+      "Wi-Fi speed and access in hostel rooms",
+      "Internet facility for hostelers"
+    ],
+    "answer": "Yes, all hostel blocks are covered by enterprise dual-band Wi-Fi (sample speed up to 100 Mbps per user) authenticated through student campus credentials, along with Ethernet ports in study rooms.",
+    "keywords": ["Wi-Fi", "internet", "hostel", "broadband", "network"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-046",
+    "category": "Hostel facilities",
+    "topic": "Hostel Security",
+    "question": "What safety and security measures exist in the hostels?",
+    "alternative_questions": [
+      "Is the girls hostel safe?",
+      "Security guards and CCTV in hostels",
+      "Are wardens available in the hostel?"
+    ],
+    "answer": "Hostels have 24/7 trained security guards, CCTV monitoring in corridors and entry gates, biometric turnstiles, and resident faculty wardens staying within each block (sample safety measures). Visitors are restricted to designated reception lounges.",
+    "keywords": ["security", "safety", "CCTV", "warden", "biometric", "girls hostel"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-047",
+    "category": "Hostel facilities",
+    "topic": "Hostel Allotment",
+    "question": "How do I apply for hostel accommodation?",
+    "alternative_questions": [
+      "Process to book a hostel room",
+      "Is hostel allotment first-come first-served?",
+      "When should I apply for hostel?"
+    ],
+    "answer": "After confirming your academic admission, select the Hostel option in the Student Portal, choose your preferred room category, and pay the hostel booking fee. Allotment is on a first-come, first-served basis with priority given to outstation first-year students (sample data).",
+    "keywords": ["apply hostel", "book room", "allotment", "outstation"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-048",
+    "category": "Hostel facilities",
+    "topic": "Hostel Laundry",
+    "question": "Are laundry and medical support available in the hostel?",
+    "alternative_questions": [
+      "Is there washing machine facility in hostel?",
+      "What happens if a hostel student falls sick at night?",
+      "Laundry and first aid in hostel"
+    ],
+    "answer": "Yes, every hostel wing has automated washing machines and scheduled dhobi/ironing collection twice a week. For medical emergencies, an on-call ambulance and 24/7 campus nurse station are available right next to the hostel zone (sample data).",
+    "keywords": ["laundry", "washing machine", "sick", "medical", "ambulance", "hostel"],
+    "source": "Sample Hostel Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-049",
+    "category": "Transportation",
+    "topic": "College Bus",
+    "question": "Does the college provide bus transportation?",
+    "alternative_questions": [
+      "Are college buses available for day scholars?",
+      "Campus transport facility",
+      "Bus service from city to college"
+    ],
+    "answer": "Yes, Greenfield Institute (Sample Campus) operates a fleet of 28 GPS-enabled buses covering all major city neighborhoods and nearby suburban hubs within a 45 km radius for students and staff.",
+    "keywords": ["bus", "transportation", "day scholar", "shuttle", "routes"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-050",
+    "category": "Transportation",
+    "topic": "Bus Fees",
+    "question": "What are the college bus fees?",
+    "alternative_questions": [
+      "How much does the transport pass cost?",
+      "Annual bus charges",
+      "Fee for college shuttle service"
+    ],
+    "answer": "Annual bus pass charges (sample data) range from INR 18,000 to INR 28,000 depending on the boarding zone distance. Passes can be renewed annually or semester-wise at the Transport Desk.",
+    "keywords": ["bus fee", "transport cost", "bus pass", "charges"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-051",
+    "category": "Transportation",
+    "topic": "Bus Routes",
+    "question": "How can I check college bus routes and timings?",
+    "alternative_questions": [
+      "Where is the bus route map?",
+      "Bus pickup points and schedule",
+      "Live bus tracking app"
+    ],
+    "answer": "Detailed route charts, pickup points, and morning/evening schedules are published on the Transport section of the Student Portal. Registered riders can also track live bus locations via the Campus Transit mobile app (sample data).",
+    "keywords": ["bus routes", "timings", "pickup points", "tracking", "schedule"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-052",
+    "category": "Transportation",
+    "topic": "Public Transport",
+    "question": "Is the campus accessible by public transport and metro?",
+    "alternative_questions": [
+      "How to reach the college by metro or city bus?",
+      "Nearest railway station and bus stop",
+      "Public transit connectivity to campus"
+    ],
+    "answer": "Yes, the sample campus is located 2.5 km from the nearest Metro Station and 400 meters from a major municipal bus stop. Electric campus feeder shuttles run every 15 minutes between the Metro Station and the Main Gate during peak hours.",
+    "keywords": ["metro", "public transport", "city bus", "railway station", "reach campus"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-053",
+    "category": "Transportation",
+    "topic": "Student Parking",
+    "question": "Is parking available on campus for student vehicles?",
+    "alternative_questions": [
+      "Can students bring two-wheelers or cars to college?",
+      "Parking facility for bikes and scooters",
+      "Vehicle pass for students"
+    ],
+    "answer": "Yes, dedicated covered parking is available for student two-wheelers and bicycles near Gate 2 after registering for a free campus vehicle sticker. Four-wheeler parking for students is limited and requires a semester parking permit (sample policy).",
+    "keywords": ["parking", "two-wheeler", "bike", "car", "vehicle pass"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-054",
+    "category": "Transportation",
+    "topic": "EV Charging",
+    "question": "Are there electric vehicle charging stations on campus?",
+    "alternative_questions": [
+      "Can I charge my electric scooter at college?",
+      "EV charging points in parking area",
+      "E-bike charging facility"
+    ],
+    "answer": "Yes, 12 slow and fast EV charging bays for electric two-wheelers and cars are installed in the Main Parking Zone as part of our sample Green Campus initiative.",
+    "keywords": ["EV", "electric vehicle", "charging", "scooter", "e-bike"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-055",
+    "category": "Transportation",
+    "topic": "Bus Pass Application",
+    "question": "How do I apply for a college bus pass?",
+    "alternative_questions": [
+      "Documents needed for bus pass",
+      "Where to register for college bus?",
+      "Process to get transport pass"
+    ],
+    "answer": "Log in to the Student ERP Portal, go to Transport Services, select your nearest boarding stop, upload one passport photograph, and pay the transport fee online to generate your digital QR bus pass (sample process).",
+    "keywords": ["apply bus pass", "register bus", "QR pass", "transport service"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-056",
+    "category": "Transportation",
+    "topic": "Weekend Shuttle",
+    "question": "Is there a weekend shuttle service for hostel students?",
+    "alternative_questions": [
+      "Bus facility for hostelers on Saturdays and Sundays",
+      "Shuttle from hostel to city center",
+      "Weekend transport for campus residents"
+    ],
+    "answer": "Yes, a complimentary weekend shuttle operates every Saturday and Sunday at fixed intervals between the campus hostels, the Metro station, and the nearest shopping district (sample facility).",
+    "keywords": ["weekend shuttle", "hostelers", "Saturday", "Sunday", "city"],
+    "source": "Sample Transport Desk 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-057",
+    "category": "Placements",
+    "topic": "Placements Overview",
+    "question": "Tell me about placements.",
+    "alternative_questions": [
+      "How are the campus placements?",
+      "Placement statistics and companies visiting",
+      "What is the placement record of the college?"
+    ],
+    "answer": "Greenfield Institute (Sample Campus) has an active Training & Placement Cell. In our sample demonstration placement report, 88% of eligible final-year students were placed across 140+ recruiting companies, with an average package of INR 6.8 LPA and highest package of INR 24 LPA.",
+    "keywords": ["placements", "jobs", "companies", "package", "LPA", "recruiters"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-058",
+    "category": "Placements",
+    "topic": "Top Recruiters",
+    "question": "Which companies visit the campus for placements?",
+    "alternative_questions": [
+      "List of top recruiters",
+      "Do MNCs and product companies hire from here?",
+      "Companies recruiting B.Tech and MBA students"
+    ],
+    "answer": "Sample recruiting partners include leading IT services, product engineering, core manufacturing, and consulting firms across software development, cloud, data analytics, embedded systems, and finance roles.",
+    "keywords": ["companies", "recruiters", "MNC", "hiring", "product companies"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-059",
+    "category": "Placements",
+    "topic": "Placement Package",
+    "question": "What is the highest and average placement package?",
+    "alternative_questions": [
+      "Average salary offered during placements",
+      "Highest CTC in campus placements",
+      "Salary package range for graduates"
+    ],
+    "answer": "According to sample demonstration placement figures, the highest domestic CTC offered was INR 24 LPA, the median package was INR 6.0 LPA, and the overall average package stood at INR 6.8 LPA for B.Tech and INR 7.4 LPA for MBA.",
+    "keywords": ["package", "salary", "CTC", "highest", "average", "LPA"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-060",
+    "category": "Placements",
+    "topic": "Placement Training",
+    "question": "Does the college provide placement training and mock interviews?",
+    "alternative_questions": [
+      "How does the placement cell prepare students?",
+      "Aptitude and coding training for placements",
+      "Soft skills and resume workshops"
+    ],
+    "answer": "Yes, starting from the 4th semester, the Placement & Career Readiness Cell conducts structured training in aptitude, data structures & algorithms, technical coding tests, group discussions, resume building, and 1-on-1 mock interviews with industry alumni.",
+    "keywords": ["training", "mock interview", "aptitude", "coding", "resume"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-061",
+    "category": "Placements",
+    "topic": "Placement Eligibility",
+    "question": "What is the eligibility criteria to sit for campus placements?",
+    "alternative_questions": [
+      "Minimum CGPA required for placements",
+      "Can students with backlogs attend placements?",
+      "Placement registration rules"
+    ],
+    "answer": "To register for campus placements (sample policy), students must have no active backlogs at the time of registration and maintain a minimum CGPA of 6.0 (some recruiters specify 7.0+ or 60% throughout 10th, 12th, and degree) along with 75% training attendance.",
+    "keywords": ["placement eligibility", "CGPA", "backlogs", "criteria"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-062",
+    "category": "Placements",
+    "topic": "Dream Offers",
+    "question": "Can a student sit for multiple placement offers?",
+    "alternative_questions": [
+      "One student one job policy",
+      "Are dream and super-dream company offers allowed?",
+      "Can I upgrade my placement offer?"
+    ],
+    "answer": "Yes, we follow a Tiered Offer Policy (sample rule): once placed in a standard tier (up to 6 LPA), a student can still appear for Dream Tier (6–12 LPA) and Super-Dream Tier (12+ LPA) recruiters to upgrade their offer.",
+    "keywords": ["multiple offers", "dream offer", "super dream", "upgrade", "policy"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-063",
+    "category": "Placements",
+    "topic": "Core Engineering Placements",
+    "question": "Are there placements for core branches like Mechanical, Civil, and ECE?",
+    "alternative_questions": [
+      "Do core companies hire Mechanical and Civil students?",
+      "Non-IT placements in college",
+      "Core engineering job opportunities"
+    ],
+    "answer": "Yes, in addition to software companies, core engineering firms in automotive, manufacturing, infrastructure, power systems, and semiconductor/VLSI sectors recruit Mechanical, Civil, and ECE graduates through dedicated core placement drives (sample data).",
+    "keywords": ["core", "Mechanical", "Civil", "ECE", "non-IT", "manufacturing"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-064",
+    "category": "Placements",
+    "topic": "Higher Studies Support",
+    "question": "Does the college support students preparing for GATE, GRE, or CAT?",
+    "alternative_questions": [
+      "Guidance for higher studies abroad or M.Tech",
+      "GATE and GRE coaching on campus",
+      "Career counseling for higher education"
+    ],
+    "answer": "Yes, the Career Guidance Cell hosts weekend GATE, GRE, IELTS, and CAT orientation workshops, SOP/LOR mentoring, and alumni higher-studies seminars for students planning postgraduate degrees.",
+    "keywords": ["GATE", "GRE", "CAT", "higher studies", "abroad", "coaching"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-065",
+    "category": "Internships",
+    "topic": "Mandatory Internship",
+    "question": "Are internships mandatory for graduation?",
+    "alternative_questions": [
+      "Is an internship required in B.Tech or MBA?",
+      "Credit requirements for summer internships",
+      "Do all students have to do an internship?"
+    ],
+    "answer": "Yes, all undergraduate and postgraduate students must complete a minimum 6-to-8-week accredited summer internship (or a 16-week final-semester industry internship in B.Tech/MBA/MCA) carrying academic credits as per sample curriculum rules.",
+    "keywords": ["internship", "mandatory", "credits", "summer internship", "graduation"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-066",
+    "category": "Internships",
+    "topic": "Internship Assistance",
+    "question": "Does the college help students find internships?",
+    "alternative_questions": [
+      "How do students get internships?",
+      "Campus internship drives",
+      "Does the placement cell arrange internships?"
+    ],
+    "answer": "Yes, the Industry Relations & Placement Cell coordinates dedicated campus internship drives starting from the 5th semester, connects students with partner startups and enterprises, and issues official NOC letters for external offers.",
+    "keywords": ["find internship", "internship drive", "NOC", "industry relations"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-067",
+    "category": "Internships",
+    "topic": "Paid Internships",
+    "question": "Do campus internships offer a stipend?",
+    "alternative_questions": [
+      "Are internships paid or unpaid?",
+      "Average internship stipend",
+      "Can I get a paid summer internship?"
+    ],
+    "answer": "Most corporate and tech internships arranged through the campus cell are paid, with sample monthly stipends typically ranging from INR 10,000 to INR 35,000. Research internships inside campus labs may be stipend-supported or credit-based.",
+    "keywords": ["stipend", "paid", "unpaid", "internship salary"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-068",
+    "category": "Internships",
+    "topic": "Research Internships",
+    "question": "Can students do in-house research internships with faculty?",
+    "alternative_questions": [
+      "Summer research fellowship on campus",
+      "Working on AI or robotics research projects with professors",
+      "Internal college internships"
+    ],
+    "answer": "Yes, students interested in R&D can apply for Summer Research Internships under faculty mentors in our AI, IoT, Cybersecurity, and Materials labs, often leading to IEEE/Scopus conference publications (sample program).",
+    "keywords": ["research internship", "faculty mentor", "R&D", "paper", "in-house"],
+    "source": "Sample Research Cell 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-069",
+    "category": "Internships",
+    "topic": "PPO Conversion",
+    "question": "Can internships lead to a Pre-Placement Offer (PPO)?",
+    "alternative_questions": [
+      "Do companies convert interns to full-time employees?",
+      "PPO opportunities through final semester internship",
+      "Full time job after internship"
+    ],
+    "answer": "Yes, around 35% of final-semester interns in our sample placement records receive Pre-Placement Offers (PPOs) from their host organizations based on project performance before final graduation.",
+    "keywords": ["PPO", "pre-placement offer", "full-time", "convert"],
+    "source": "Sample Placement Cell Report 2025 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-070",
+    "category": "Internships",
+    "topic": "Internship NOC",
+    "question": "How do I get a No Objection Certificate (NOC) for an external internship?",
+    "alternative_questions": [
+      "Process to get college permission letter for internship",
+      "Where to apply for internship NOC?",
+      "Attendance exemption for final semester internship"
+    ],
+    "answer": "Submit your internship offer letter through the Department Internship Coordinator on the ERP Portal at least 7 days before joining. Once approved by the HOD and Placement Officer, a digital NOC is issued within two working days.",
+    "keywords": ["NOC", "permission letter", "external internship", "HOD"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-071",
+    "category": "Internships",
+    "topic": "Internship Evaluation",
+    "question": "How are student internships evaluated for grades?",
+    "alternative_questions": [
+      "Internship report and viva process",
+      "Assessment criteria for summer internship",
+      "How do I submit my internship certificate?"
+    ],
+    "answer": "Internships are evaluated through a completion certificate, supervisor feedback form, a structured technical report, and a viva-voce presentation before a two-member department faculty panel (sample regulation).",
+    "keywords": ["internship evaluation", "viva", "report", "grades", "certificate"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-072",
+    "category": "Internships",
+    "topic": "Startup Incubation",
+    "question": "Can working on my own startup count as an internship?",
+    "alternative_questions": [
+      "Entrepreneurship alternative to internship",
+      "Campus startup incubation support for students",
+      "Can I build a product instead of an industry internship?"
+    ],
+    "answer": "Yes, students incubated under the Campus Innovation & Entrepreneurship Cell (CIEC) with a registered prototype or startup milestone plan can apply to have their venture evaluated for internship credits (sample policy).",
+    "keywords": ["startup", "incubation", "entrepreneurship", "CIEC", "venture"],
+    "source": "Sample Innovation Cell 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-073",
+    "category": "Examination",
+    "topic": "Examination Pattern",
+    "question": "What is the examination and grading pattern?",
+    "alternative_questions": [
+      "How are internal and external marks divided?",
+      "Is the college following CBCS grading system?",
+      "Exam pattern for semester courses"
+    ],
+    "answer": "The institute follows a Choice-Based Credit System (CBCS) with a 10-point SGPA/CGPA grading scale (sample pattern). Each theory course is evaluated out of 100 marks: 40 marks for Continuous Internal Evaluation (CIE) and 60 marks for the Semester End Examination (SEE).",
+    "keywords": ["examination", "exam pattern", "CBCS", "CGPA", "CIE", "SEE", "marks"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-074",
+    "category": "Examination",
+    "topic": "Passing Criteria",
+    "question": "What is the minimum passing marks in exams?",
+    "alternative_questions": [
+      "How much do I need to pass a subject?",
+      "Minimum CIE and SEE marks required to pass",
+      "Pass percentage in semester exams"
+    ],
+    "answer": "To pass a course (sample regulation), a student must score at least 40% in Continuous Internal Evaluation (16/40), at least 35% in the Semester End Exam (21/60), and an overall combined minimum of 40 out of 100 marks.",
+    "keywords": ["passing marks", "pass", "minimum", "fail", "percentage"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-075",
+    "category": "Examination",
+    "topic": "Supplementary Exams",
+    "question": "How do backlog or supplementary exams work?",
+    "alternative_questions": [
+      "What happens if I fail a subject?",
+      "When are arrear or supplementary exams held?",
+      "Rules for clearing backlogs"
+    ],
+    "answer": "Students who do not clear a course in the regular attempt can register for Supplementary / Backlog Examinations held at the end of every semester and during a dedicated Fast-Track Summer Term (sample rule).",
+    "keywords": ["backlog", "supplementary", "arrear", "fail", "re-exam"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-076",
+    "category": "Examination",
+    "topic": "Revaluation",
+    "question": "Can I apply for exam paper revaluation or photocopy?",
+    "alternative_questions": [
+      "How to request rechecking of answer sheet?",
+      "Answer script challenge valuation process",
+      "Revaluation fee and deadline"
+    ],
+    "answer": "Yes, within 5 working days of result declaration, students can apply online through the Exam Portal for a scanned photocopy of their answer booklet (INR 300 per paper) and/or formal revaluation (INR 600 per paper, sample fee).",
+    "keywords": ["revaluation", "rechecking", "photocopy", "answer sheet", "marks"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-077",
+    "category": "Examination",
+    "topic": "Hall Ticket",
+    "question": "How do I download my exam hall ticket?",
+    "alternative_questions": [
+      "Where to get the admit card for semester exams?",
+      "When are hall tickets released?",
+      "Exam admit card download steps"
+    ],
+    "answer": "Digital Hall Tickets (Admit Cards) are released 5 days before the Semester End Examinations on the Student ERP Portal, provided all fee dues are cleared and minimum attendance requirements are met.",
+    "keywords": ["hall ticket", "admit card", "download", "exam"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-078",
+    "category": "Examination",
+    "topic": "Exam Results",
+    "question": "Where and when are semester exam results declared?",
+    "alternative_questions": [
+      "How long does it take to get exam results?",
+      "How to check my SGPA and grade card?",
+      "Result portal link"
+    ],
+    "answer": "Provisional semester results and digital grade cards are typically published within 3 weeks of the final exam date on the Results section of the Student Portal. Original consolidated mark cards are distributed via respective departments.",
+    "keywords": ["results", "SGPA", "grade card", "declared", "portal"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-079",
+    "category": "Examination",
+    "topic": "Missed Internal Exam",
+    "question": "What if I miss an internal assessment due to illness?",
+    "alternative_questions": [
+      "Makeup test for medical emergency",
+      "I missed my CIE test because of sickness",
+      "Re-test policy for internal exams"
+    ],
+    "answer": "If a student misses an internal test due to hospitalization, medical emergency, or representing the college in an official event, a single makeup internal test may be granted upon submitting valid medical/event documentation to the HOD within 3 days (sample policy).",
+    "keywords": ["missed exam", "makeup test", "internal", "CIE", "illness", "medical"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-080",
+    "category": "Examination",
+    "topic": "Year Back Rules",
+    "question": "What are the promotion and year-back rules?",
+    "alternative_questions": [
+      "How many backlogs are allowed for promotion to next year?",
+      "Criteria to move from 2nd year to 3rd year",
+      "Credit shortage rules"
+    ],
+    "answer": "Under sample promotion rules, students may carry up to 4 backlog subjects while progressing from one academic year to the next. Carrying more than 4 backlogs requires clearing excess backlogs in the summer term before registering for the higher year.",
+    "keywords": ["promotion", "year back", "backlogs allowed", "next year"],
+    "source": "Sample Examination Manual 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-081",
+    "category": "Attendance",
+    "topic": "Minimum Attendance",
+    "question": "What is the minimum attendance requirement?",
+    "alternative_questions": [
+      "How much attendance percentage is mandatory to write exams?",
+      "Is 75 percent attendance compulsory?",
+      "Attendance rules for semester exams"
+    ],
+    "answer": "A minimum of 75% attendance in each registered course (theory and lab separately) is mandatory to appear for the Semester End Examination as per sample academic regulations.",
+    "keywords": ["attendance", "minimum", "75%", "compulsory", "mandatory"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-082",
+    "category": "Attendance",
+    "topic": "Medical Condonation",
+    "question": "Is attendance condonation available for medical reasons?",
+    "alternative_questions": [
+      "What if my attendance is between 65% and 75% due to illness?",
+      "Medical leave concession in attendance",
+      "Can low attendance be condoned?"
+    ],
+    "answer": "Students with attendance between 65% and 74% due to genuine medical hospitalization or bereavement may apply for condonation by submitting verified medical records to the Principal's Committee before the semester ends (sample rule). Attendance below 65% cannot be condoned.",
+    "keywords": ["condonation", "medical leave", "65%", "low attendance", "illness"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-083",
+    "category": "Attendance",
+    "topic": "Attendance Shortage",
+    "question": "What happens if my attendance falls below the required limit?",
+    "alternative_questions": [
+      "Consequences of attendance shortage",
+      "Will I be detained if attendance is below 65%?",
+      "NSAR or detained rules for low attendance"
+    ],
+    "answer": "Students whose attendance remains below the minimum eligible threshold without approved condonation are marked ineligible (NSAR) for that course's Semester End Examination and must re-register for the course in the next offering (sample rule).",
+    "keywords": ["shortage", "detained", "NSAR", "ineligible", "below limit"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-084",
+    "category": "Attendance",
+    "topic": "Check Attendance",
+    "question": "How can students track their daily attendance?",
+    "alternative_questions": [
+      "Where do I check my attendance percentage?",
+      "Is there an app to monitor attendance?",
+      "Do parents get attendance alerts?"
+    ],
+    "answer": "Daily subject-wise attendance is updated in real time on the Student ERP Portal and mobile app. Automated monthly attendance summaries are sent to students and parents when attendance drops below 80%.",
+    "keywords": ["check attendance", "track", "ERP", "app", "alerts"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-085",
+    "category": "Attendance",
+    "topic": "On-Duty Attendance",
+    "question": "Do students get attendance for hackathons, sports, or college events?",
+    "alternative_questions": [
+      "How does On-Duty (OD) attendance work?",
+      "Attendance exemption for representing college in competitions",
+      "Event participation attendance rules"
+    ],
+    "answer": "Yes, students officially nominated to represent the college at inter-collegiate hackathons, technical symposiums, NSS/NCC camps, or university sports tournaments are granted On-Duty (OD) attendance credit upon HOD and Faculty Coordinator sign-off (sample policy).",
+    "keywords": ["on duty", "OD", "hackathon", "sports", "events", "attendance"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-086",
+    "category": "Attendance",
+    "topic": "Biometric Attendance",
+    "question": "How is student attendance recorded in classes?",
+    "alternative_questions": [
+      "Is attendance taken digitally or on paper?",
+      "Smart attendance system in classrooms",
+      "RFID or faculty ERP attendance"
+    ],
+    "answer": "Faculty record attendance digitally during each lecture and laboratory session through the Campus ERP system, synchronized immediately with the student dashboard.",
+    "keywords": ["recorded", "digital", "ERP", "classroom attendance"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-087",
+    "category": "Attendance",
+    "topic": "Late Entry Policy",
+    "question": "What is the late entry rule for morning classes?",
+    "alternative_questions": [
+      "Can I enter class if I am 10 minutes late?",
+      "Class start time and grace period",
+      "Grace minutes for attendance"
+    ],
+    "answer": "Morning lectures begin at 9:00 AM with a 5-minute grace window. Students arriving later than 10 minutes after the hour may attend the lecture with faculty permission, though attendance marking remains at the instructor's discretion (sample policy).",
+    "keywords": ["late entry", "grace window", "morning class", "9 AM"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-088",
+    "category": "Attendance",
+    "topic": "Internship Attendance",
+    "question": "How is attendance managed during full-time final-semester internships?",
+    "alternative_questions": [
+      "Do final year interns have to attend classes?",
+      "Attendance exemption for industry internship",
+      "Weekly reporting during internship"
+    ],
+    "answer": "Final-semester students approved for full-time off-campus internships are exempted from regular classroom attendance, provided they submit bi-weekly progress logs verified by their company supervisor and faculty guide (sample policy).",
+    "keywords": ["internship attendance", "final semester", "exempted", "progress logs"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-089",
+    "category": "Library",
+    "topic": "Library Timings",
+    "question": "What are the library timings?",
+    "alternative_questions": [
+      "When does the college library open and close?",
+      "Is the library open on weekends or during exams?",
+      "Reading room hours"
+    ],
+    "answer": "The Central Library is open Monday to Saturday from 8:00 AM to 8:00 PM (sample schedule). During semester examination weeks, the air-conditioned Reading Hall stays open until 11:00 PM, and on Sundays from 9:00 AM to 5:00 PM.",
+    "keywords": ["library", "timings", "hours", "open", "close", "reading room"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-090",
+    "category": "Library",
+    "topic": "Book Borrowing",
+    "question": "How many books can a student borrow from the library?",
+    "alternative_questions": [
+      "Book issue limit and return duration",
+      "How long can I keep a library book?",
+      "Library borrowing rules"
+    ],
+    "answer": "Undergraduate students can borrow up to 4 books at a time for 14 days, while postgraduate students can borrow up to 6 books for 21 days (sample rules). Books can be renewed once online if not reserved by another student.",
+    "keywords": ["borrow", "issue books", "limit", "14 days", "renew"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-091",
+    "category": "Library",
+    "topic": "Digital Library",
+    "question": "Does the library have digital resources like IEEE and Springer?",
+    "alternative_questions": [
+      "Are e-books and online research journals available?",
+      "Remote access to digital library",
+      "IEEE Xplore and NPTEL access"
+    ],
+    "answer": "Yes, the Digital Library subscribes to IEEE Xplore, SpringerLink, ScienceDirect, ACM Digital Library, and DELNET, along with 15,000+ e-books and offline NPTEL video archives, accessible on campus and via VPN remotely (sample resources).",
+    "keywords": ["digital library", "IEEE", "Springer", "e-books", "journals", "VPN"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-092",
+    "category": "Library",
+    "topic": "Library Fine",
+    "question": "What is the late fine for overdue library books?",
+    "alternative_questions": [
+      "Penalty for returning a book late",
+      "Lost library book replacement rules",
+      "Overdue charges in library"
+    ],
+    "answer": "An overdue fine of INR 2 per book per day applies after the return due date (sample rule). If a borrowed book is lost, the student must replace it with a new copy of the same or latest edition or pay its current list price.",
+    "keywords": ["library fine", "overdue", "late return", "lost book"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-093",
+    "category": "Library",
+    "topic": "Book Bank",
+    "question": "Is there a Book Bank facility for semester textbooks?",
+    "alternative_questions": [
+      "Can I borrow full semester textbooks?",
+      "Book bank scheme for SC/ST or needy students",
+      "Semester textbook lending"
+    ],
+    "answer": "Yes, the Central Library operates a Semester Book Bank where students can borrow a complete set of core semester textbooks for the entire term for a nominal maintenance fee (free for EWS and SC/ST scholarship holders, sample scheme).",
+    "keywords": ["book bank", "textbooks", "semester books"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-094",
+    "category": "Library",
+    "topic": "Library Membership",
+    "question": "How do I activate my library card and account?",
+    "alternative_questions": [
+      "Do I need a separate library ID card?",
+      "How to log in to library OPAC catalog?",
+      "Student ID card as library card"
+    ],
+    "answer": "Your RFID-enabled Student ID Card automatically functions as your library membership card after first-semester registration. You can search book availability anytime through the web OPAC catalog using your Roll Number.",
+    "keywords": ["library card", "OPAC", "RFID", "activate", "membership"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-095",
+    "category": "Library",
+    "topic": "Discussion Rooms",
+    "question": "Are there quiet study spaces and group discussion rooms in the library?",
+    "alternative_questions": [
+      "Can students study with laptops in the library?",
+      "Group project rooms in library",
+      "Power outlets and Wi-Fi in reading hall"
+    ],
+    "answer": "Yes, the library includes a silent individual reading zone with power outlets at every desk, high-speed Wi-Fi, 40 desktop terminals, and 4 sound-insulated group discussion pods that students can reserve for team projects.",
+    "keywords": ["study space", "discussion rooms", "laptop", "silent zone", "power outlets"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-096",
+    "category": "Library",
+    "topic": "Previous Question Papers",
+    "question": "Where can I find previous year exam question papers?",
+    "alternative_questions": [
+      "Are old semester question papers available in library?",
+      "Past exam paper archive",
+      "Download previous question papers"
+    ],
+    "answer": "Yes, the Library Digital Repository hosts a searchable archive of the past 7 years of semester question papers and model lab manuals across all branches, downloadable using your student login.",
+    "keywords": ["previous question papers", "old papers", "repository", "archive"],
+    "source": "Sample Library Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-097",
+    "category": "Campus facilities",
+    "topic": "Campus Wi-Fi",
+    "question": "Is the entire campus Wi-Fi enabled?",
+    "alternative_questions": [
+      "How is internet connectivity on campus?",
+      "Wi-Fi access in classrooms and canteen",
+      "Student Wi-Fi login details"
+    ],
+    "answer": "Yes, the entire 25-acre sample campus—including academic blocks, seminar halls, library, cafeteria, and hostels—is covered by 1 Gbps leased-line enterprise Wi-Fi accessible via each student's unique campus ID.",
+    "keywords": ["campus Wi-Fi", "internet", "connectivity", "network"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-098",
+    "category": "Campus facilities",
+    "topic": "Cafeteria",
+    "question": "What cafeteria and food court options are on campus?",
+    "alternative_questions": [
+      "Is there a college canteen?",
+      "Food courts and coffee shops in college",
+      "Canteen timings and hygiene"
+    ],
+    "answer": "The campus features a multi-cuisine Food Court, a South/North Indian Student Canteen, and a Bakery & Coffee Kiosk open from 8:00 AM to 7:30 PM. All outlets follow periodic food safety and hygiene audits (sample facilities).",
+    "keywords": ["cafeteria", "canteen", "food court", "coffee", "snacks"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-099",
+    "category": "Campus facilities",
+    "topic": "Medical Center",
+    "question": "What medical and first-aid facilities are available on campus?",
+    "alternative_questions": [
+      "Is there a doctor or health clinic in college?",
+      "Campus infirmary and ambulance availability",
+      "Health center timings"
+    ],
+    "answer": "An on-campus Medical & Wellness Clinic staffed with a full-time nurse and visiting physician operates during college hours, supported by a 24/7 emergency ambulance and tie-up with a multi-specialty hospital 3 km away (sample facility).",
+    "keywords": ["medical", "clinic", "doctor", "first aid", "ambulance", "health"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-100",
+    "category": "Campus facilities",
+    "topic": "Auditorium",
+    "question": "What auditorium and seminar hall facilities exist?",
+    "alternative_questions": [
+      "Capacity of the college auditorium",
+      "Conference and seminar rooms on campus",
+      "Event venues inside the college"
+    ],
+    "answer": "The campus includes a 900-seat air-conditioned Main Auditorium with acoustic staging and projection, an open-air amphitheater, and six smart seminar halls equipped for guest lectures, hackathons, and placement talks (sample data).",
+    "keywords": ["auditorium", "seminar hall", "amphitheater", "events", "capacity"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-101",
+    "category": "Campus facilities",
+    "topic": "Banking and ATM",
+    "question": "Are there bank branches or ATMs on campus?",
+    "alternative_questions": [
+      "Is there an ATM inside the college?",
+      "Banking and stationery store facilities",
+      "Printout and photocopy shop on campus"
+    ],
+    "answer": "Yes, a 24/7 ATM kiosk, an extension bank counter for student account services, and a campus Co-operative Stationery & Print Center (for binding, prints, and lab manuals) are located near the Academic Block A.",
+    "keywords": ["ATM", "bank", "stationery", "photocopy", "printout"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-102",
+    "category": "Campus facilities",
+    "topic": "Accessibility",
+    "question": "Is the campus wheelchair-accessible for differently-abled students?",
+    "alternative_questions": [
+      "Are there ramps and elevators in academic buildings?",
+      "Accessibility support for PwD students",
+      "Lifts in college blocks"
+    ],
+    "answer": "Yes, all academic blocks, hostels, the library, and the auditorium are barrier-free with wheelchair ramps, elevators, tactile pathways, and accessible restrooms (sample accessibility features).",
+    "keywords": ["wheelchair", "accessibility", "ramps", "elevators", "lifts", "PwD"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-103",
+    "category": "Campus facilities",
+    "topic": "Innovation Lab",
+    "question": "Is there a Makerspace or Innovation Lab for student projects?",
+    "alternative_questions": [
+      "3D printing and hardware prototyping lab",
+      "Where can students build hackathon projects?",
+      "Tinkering and robotics lab facilities"
+    ],
+    "answer": "Yes, the 24/7 Student Makerspace & Tinkering Lab provides 3D printers, laser cutters, Arduino/Raspberry Pi kits, oscilloscopes, and cloud sandbox credits for student prototypes and hackathon teams (sample facility).",
+    "keywords": ["makerspace", "innovation lab", "3D printer", "robotics", "prototype"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-104",
+    "category": "Campus facilities",
+    "topic": "Green Campus",
+    "question": "What sustainability and green initiatives exist on campus?",
+    "alternative_questions": [
+      "Does the college use solar power or rainwater harvesting?",
+      "Eco-friendly campus facilities",
+      "Environment initiatives at college"
+    ],
+    "answer": "The sample campus operates a 400 kW rooftop solar plant, rainwater harvesting pits, a sewage treatment plant for garden irrigation, and plastic-free hydration stations across every floor.",
+    "keywords": ["green campus", "solar", "rainwater", "sustainability", "eco-friendly"],
+    "source": "Sample Campus Facilities Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-105",
+    "category": "Sports",
+    "topic": "Sports Facilities",
+    "question": "What sports facilities are available on campus?",
+    "alternative_questions": [
+      "Does the college have a cricket ground and basketball court?",
+      "Indoor and outdoor games facilities",
+      "Sports infrastructure in college"
+    ],
+    "answer": "Campus sports facilities (sample data) include a full-size cricket and football ground, 400m athletic track, floodlit basketball and volleyball courts, synthetic badminton courts, table tennis arena, and a chess/carrom indoor lounge.",
+    "keywords": ["sports", "cricket", "football", "basketball", "badminton", "games"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-106",
+    "category": "Sports",
+    "topic": "Campus Gym",
+    "question": "Is there a gymnasium on campus for students?",
+    "alternative_questions": [
+      "College gym timings and fees",
+      "Fitness center for hostel and day scholars",
+      "Workout facilities in college"
+    ],
+    "answer": "Yes, a modern air-conditioned Fitness Center & Gymnasium with cardio machines, free weights, and a certified trainer is available free of charge for students from 6:00 AM to 9:00 AM and 4:00 PM to 8:30 PM (separate slots for boys and girls, sample schedule).",
+    "keywords": ["gym", "gymnasium", "fitness", "workout", "timings"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-107",
+    "category": "Sports",
+    "topic": "Sports Teams",
+    "question": "How can students join college sports teams?",
+    "alternative_questions": [
+      "Sports selection trials schedule",
+      "Does the college participate in inter-university tournaments?",
+      "How to try out for the football or cricket team?"
+    ],
+    "answer": "Annual selection trials for college varsity teams are conducted in August–September by the Department of Physical Education. Selected athletes receive coaching, kits, travel sponsorship, and On-Duty attendance for inter-college tournaments (sample data).",
+    "keywords": ["sports team", "trials", "tournaments", "varsity", "coaching"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-108",
+    "category": "Sports",
+    "topic": "Sports Equipment",
+    "question": "Can students borrow sports equipment for casual play?",
+    "alternative_questions": [
+      "How to issue bats, rackets, or footballs?",
+      "Sports gear availability",
+      "Ground timings after classes"
+    ],
+    "answer": "Yes, registered students can borrow cricket kits, footballs, basketballs, and badminton rackets free of cost from the Sports Complex counter between 4:00 PM and 7:30 PM by presenting their Student ID card.",
+    "keywords": ["sports equipment", "borrow", "racket", "bat", "football"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-109",
+    "category": "Sports",
+    "topic": "Annual Sports Meet",
+    "question": "Does the college organize an annual sports fest?",
+    "alternative_questions": [
+      "Inter-department sports tournament",
+      "Annual athletic meet details",
+      "When is the college sports day?"
+    ],
+    "answer": "Yes, the college hosts 'Olympia' (sample annual sports fest) every February featuring inter-departmental leagues in cricket, football, badminton, athletics, kabaddi, and e-sports, plus an annual inter-collegiate invitational cup.",
+    "keywords": ["sports fest", "annual sports", "athletic meet", "tournament"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-110",
+    "category": "Sports",
+    "topic": "Yoga and Meditation",
+    "question": "Are yoga and wellness sessions offered on campus?",
+    "alternative_questions": [
+      "Is there a yoga club or meditation hall?",
+      "Morning yoga classes for students",
+      "Wellness and mindfulness activities"
+    ],
+    "answer": "Yes, morning Yoga & Mindfulness sessions are held three times a week at the Wellness Studio (sample facility), open to all hostel and day-scholar students.",
+    "keywords": ["yoga", "meditation", "wellness", "mindfulness"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-111",
+    "category": "Sports",
+    "topic": "Indoor Sports",
+    "question": "What indoor sports are available during rainy days?",
+    "alternative_questions": [
+      "Indoor games hall facilities",
+      "Is there table tennis or chess in college?",
+      "Indoor badminton courts"
+    ],
+    "answer": "The Indoor Sports Arena houses four wooden/synthetic badminton courts, six table tennis tables, carrom and chess boards, and an indoor warm-up zone usable year-round.",
+    "keywords": ["indoor sports", "badminton", "table tennis", "chess", "carrom"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-112",
+    "category": "Sports",
+    "topic": "Swimming and Tennis",
+    "question": "Is there a swimming pool or lawn tennis court?",
+    "alternative_questions": [
+      "Does the campus have a swimming pool?",
+      "Tennis court availability",
+      "Aquatic sports facility"
+    ],
+    "answer": "While the campus currently offers two synthetic lawn tennis courts on site, there is no on-campus swimming pool; however, the college has a discounted partner tie-up with a nearby Olympic-size aquatic center for varsity swimmers (sample data).",
+    "keywords": ["swimming pool", "tennis", "aquatic", "court"],
+    "source": "Sample Sports & Athletics Guide 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-113",
+    "category": "Cultural activities",
+    "topic": "Student Clubs",
+    "question": "What student clubs and societies are active on campus?",
+    "alternative_questions": [
+      "List of technical and cultural clubs",
+      "Extracurricular clubs I can join",
+      "Music, dance, and coding clubs"
+    ],
+    "answer": "Students can join 20+ active clubs (sample clubs) spanning Coding & AI Club, Robotics Society, IEEE/ACM Student Chapters, Music & Band Club, Dance Troupe, Dramatics, Photography, Literary & Debate Society, Eco Club, and NSS.",
+    "keywords": ["clubs", "societies", "coding club", "music", "dance", "extracurricular"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-114",
+    "category": "Cultural activities",
+    "topic": "Annual Cultural Fest",
+    "question": "When is the annual cultural and technical fest held?",
+    "alternative_questions": [
+      "Tell me about the college fest",
+      "Annual tech fest and cultural festival",
+      "Major campus festivals"
+    ],
+    "answer": "Our flagship annual cultural fest 'Aura' and national technical fest 'TechVista' (sample event names) take place each March over three days, featuring concerts, hackathons, robotics battles, fashion shows, and pro-nights.",
+    "keywords": ["cultural fest", "tech fest", "annual fest", "festival", "concerts"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-115",
+    "category": "Cultural activities",
+    "topic": "Hackathons",
+    "question": "Does the college organize hackathons and coding competitions?",
+    "alternative_questions": [
+      "Are there 24-hour hackathons on campus?",
+      "Coding contests and ideathons",
+      "Technical fests and events"
+    ],
+    "answer": "Yes, the Coding & AI Club hosts two major 24-hour hackathons every year along with monthly competitive programming contests, Smart India Hackathon (SIH) internal qualifiers, and open-source sprints (sample activities).",
+    "keywords": ["hackathon", "coding competition", "SIH", "ideathon"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-116",
+    "category": "Cultural activities",
+    "topic": "Joining Clubs",
+    "question": "How can freshers join a club or student council?",
+    "alternative_questions": [
+      "When do club auditions happen?",
+      "How to become a member of student clubs?",
+      "Club fair for first year students"
+    ],
+    "answer": "During the 'Club Expo' held in the second week of the odd semester, first-year students can explore stalls, sign up digitally for up to three clubs, and attend casual orientation auditions.",
+    "keywords": ["join club", "freshers", "auditions", "student council", "sign up"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-117",
+    "category": "Cultural activities",
+    "topic": "Freshers Orientation",
+    "question": "Is there a freshers induction and welcome program?",
+    "alternative_questions": [
+      "What happens during the first week of college?",
+      "Student induction program details",
+      "Freshers day celebration"
+    ],
+    "answer": "Yes, a 5-day Student Induction Program is organized at the start of the academic year featuring campus tours, faculty meet-and-greets, Python/math bridge sessions, alumni talks, and a Freshers Welcome Evening.",
+    "keywords": ["freshers", "orientation", "induction", "welcome"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-118",
+    "category": "Cultural activities",
+    "topic": "NSS and Social Work",
+    "question": "Are NSS, NCC, or community service programs available?",
+    "alternative_questions": [
+      "Can students join NSS or volunteering clubs?",
+      "Blood donation and social outreach activities",
+      "Community service units on campus"
+    ],
+    "answer": "Yes, an active National Service Scheme (NSS) unit and Rotaract Club run rural digital literacy drives, blood donation camps, tree plantation events, and sustainability awareness programs throughout the year.",
+    "keywords": ["NSS", "NCC", "volunteering", "community service", "blood donation"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-119",
+    "category": "Cultural activities",
+    "topic": "Activity Credits",
+    "question": "Do cultural and co-curricular activities carry academic points?",
+    "alternative_questions": [
+      "AICTE activity points for clubs and events",
+      "Are extra-curricular activities graded?",
+      "Certificates for participating in fests"
+    ],
+    "answer": "Yes, students earn mandatory Co-Curricular Activity Points (sample target: 100 points across 4 years for B.Tech) by participating in technical clubs, cultural fests, hackathons, NSS camps, and sports events.",
+    "keywords": ["activity points", "AICTE", "certificates", "co-curricular"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-120",
+    "category": "Cultural activities",
+    "topic": "Cultural Funding",
+    "question": "Does the college sponsor students attending external fests?",
+    "alternative_questions": [
+      "Travel funding for inter-college competitions",
+      "Support for participating in outside hackathons",
+      "Reimbursement for competition winners"
+    ],
+    "answer": "Yes, the Student Affairs Office reimburses registration fees and standard travel expenses (up to INR 5,000 per student per year, sample cap) for official teams representing the college at national technical or cultural finals.",
+    "keywords": ["sponsor", "reimburse", "external fest", "travel funding", "competition"],
+    "source": "Sample Student Life Handbook 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-121",
+    "category": "Academic calendar",
+    "topic": "Semester Schedule",
+    "question": "When does the academic year and semester start?",
+    "alternative_questions": [
+      "Academic calendar dates for odd and even semesters",
+      "When do classes begin for new admissions?",
+      "Semester start and end months"
+    ],
+    "answer": "In our sample academic calendar, the Odd Semester runs from August to December (first-year classes start mid-August), and the Even Semester runs from January to May.",
+    "keywords": ["academic calendar", "semester start", "August", "January", "classes begin"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-122",
+    "category": "Academic calendar",
+    "topic": "College Timings",
+    "question": "What are the regular college working hours and class timings?",
+    "alternative_questions": [
+      "What time do classes start and end?",
+      "College daily schedule",
+      "Is Saturday a working day?"
+    ],
+    "answer": "Regular academic hours are 9:00 AM to 4:30 PM, Monday through Friday, with a lunch break from 12:45 PM to 1:30 PM (sample timetable). Alternate Saturdays are reserved for club events, remedial classes, and placement workshops.",
+    "keywords": ["college timings", "working hours", "9 AM", "Saturday", "schedule"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-123",
+    "category": "Academic calendar",
+    "topic": "Semester Vacations",
+    "question": "When are summer and winter semester breaks scheduled?",
+    "alternative_questions": [
+      "How long is the summer vacation?",
+      "Winter break dates between semesters",
+      "College holidays between terms"
+    ],
+    "answer": "Students get a 2-week Winter Break in late December after odd-semester exams and a 6-to-8-week Summer Break in June–July, which is typically utilized for mandatory summer internships or fast-track courses (sample calendar).",
+    "keywords": ["vacation", "summer break", "winter break", "holidays"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-124",
+    "category": "Academic calendar",
+    "topic": "Internal Test Dates",
+    "question": "When are internal assessment tests conducted during a semester?",
+    "alternative_questions": [
+      "Schedule for mid-term exams",
+      "How many internal tests per semester?",
+      "CIE exam schedule"
+    ],
+    "answer": "Three Continuous Internal Evaluation (CIE) tests are scheduled evenly across each 16-week semester—typically in Weeks 5, 10, and 14—alongside continuous lab assessments and mini-projects (sample schedule).",
+    "keywords": ["internal test", "mid-term", "CIE", "schedule", "weeks"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-125",
+    "category": "Academic calendar",
+    "topic": "Public Holidays",
+    "question": "Where can I download the official academic calendar and holiday list?",
+    "alternative_questions": [
+      "List of declared college holidays",
+      "Where is the semester calendar PDF?",
+      "Public holidays observed by college"
+    ],
+    "answer": "The complete Academic Calendar and Gazette Holiday List is published before each semester under the Academics tab on the college website and inside the Student ERP Portal.",
+    "keywords": ["holiday list", "calendar PDF", "download", "public holidays"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-126",
+    "category": "Academic calendar",
+    "topic": "Convocation",
+    "question": "When is the annual graduation convocation held?",
+    "alternative_questions": [
+      "When do graduates receive their degree certificates?",
+      "Annual convocation month",
+      "Graduation ceremony schedule"
+    ],
+    "answer": "The Annual Convocation Ceremony for graduating batches is normally held in October or November each year (sample schedule). Provisional degree certificates are issued immediately after final-semester results.",
+    "keywords": ["convocation", "graduation", "degree certificate", "ceremony"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-127",
+    "category": "Academic calendar",
+    "topic": "Semester Registration",
+    "question": "When does semester course registration happen?",
+    "alternative_questions": [
+      "How do students pick open electives?",
+      "Course registration window before semester",
+      "Enrollment deadline for next semester"
+    ],
+    "answer": "Course and elective registration opens online on the ERP Portal during the final week of the preceding semester break and closes 5 days after classes commence (sample timeline).",
+    "keywords": ["course registration", "electives", "enrollment", "window"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-128",
+    "category": "Academic calendar",
+    "topic": "Parent Teacher Meeting",
+    "question": "Does the college conduct Parent-Teacher Meetings (PTM)?",
+    "alternative_questions": [
+      "How are parents updated on academic progress?",
+      "When are parent meetings held?",
+      "Parent portal access"
+    ],
+    "answer": "Yes, departmental Parent-Teacher Interactions are held once per semester after the first internal test (available in both in-person and online video modes), and parents also receive dedicated ERP Parent Portal credentials.",
+    "keywords": ["parent teacher", "PTM", "parents", "progress"],
+    "source": "Sample Academic Calendar 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-129",
+    "category": "Faculty information",
+    "topic": "Faculty Qualifications",
+    "question": "What are the qualifications of the teaching faculty?",
+    "alternative_questions": [
+      "How many PhD professors are in the college?",
+      "Tell me about faculty experience and background",
+      "Quality of teachers and professors"
+    ],
+    "answer": "Greenfield Institute (Sample Campus) has 180+ full-time faculty members, with over 48% holding Ph.D. degrees from premier institutions and the remainder holding M.Tech/MBA degrees with industry and research experience.",
+    "keywords": ["faculty", "professors", "PhD", "qualifications", "teachers"],
+    "source": "Sample Faculty Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-130",
+    "category": "Faculty information",
+    "topic": "Student Faculty Ratio",
+    "question": "What is the student-to-faculty ratio?",
+    "alternative_questions": [
+      "How many students are in one class or mentoring group?",
+      "Class size and teacher ratio",
+      "Faculty mentorship per student"
+    ],
+    "answer": "The campus maintains an average student-to-faculty ratio of 15:1 (sample figure). Every batch of 20 students is assigned a dedicated Faculty Proctor/Mentor for continuous academic and career guidance.",
+    "keywords": ["ratio", "15:1", "class size", "proctor", "mentor"],
+    "source": "Sample Faculty Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-131",
+    "category": "Faculty information",
+    "topic": "Faculty Mentoring",
+    "question": "How does the faculty mentor and proctor system work?",
+    "alternative_questions": [
+      "Who helps students with academic doubts outside class?",
+      "Faculty consultation hours",
+      "Proctor meetings for students"
+    ],
+    "answer": "Each student is paired with a Faculty Mentor from Day 1 until graduation. Mentors meet students bi-weekly, review attendance and test scores, and faculty hold 4 dedicated office hours weekly for one-on-one doubt clearing.",
+    "keywords": ["mentor", "proctor", "office hours", "doubts", "guidance"],
+    "source": "Sample Faculty Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-132",
+    "category": "Faculty information",
+    "topic": "Faculty Directory",
+    "question": "Where can I find faculty profiles and contact emails?",
+    "alternative_questions": [
+      "How to contact a professor or HOD?",
+      "Faculty directory on college website",
+      "List of department heads"
+    ],
+    "answer": "Complete faculty profiles, research areas, publications, and official `@greenfield-sample.edu` email IDs are listed under each Department's 'People' page on the college website.",
+    "keywords": ["faculty profiles", "email", "HOD", "directory", "contact professor"],
+    "source": "Sample Faculty Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-133",
+    "category": "Faculty information",
+    "topic": "Industry Adjunct Faculty",
+    "question": "Do industry experts teach any courses or workshops?",
+    "alternative_questions": [
+      "Guest lectures and visiting professors",
+      "Professors of Practice from industry",
+      "Corporate trainers on campus"
+    ],
+    "answer": "Yes, each department invites Professors of Practice and senior industry engineers from partner companies to co-teach specialized electives in Cloud Native Apps, Applied AI, FinTech, and Embedded Linux.",
+    "keywords": ["industry experts", "visiting faculty", "guest lecture", "professor of practice"],
+    "source": "Sample Faculty Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-134",
+    "category": "Faculty information",
+    "topic": "Project Guides",
+    "question": "How are faculty guides assigned for final-year B.Tech projects?",
+    "alternative_questions": [
+      "How do students choose a project supervisor?",
+      "Capstone project mentorship",
+      "Can I pick my own project guide?"
+    ],
+    "answer": "At the start of the 7th semester, faculty publish project research domains on the department portal. Student teams of 2–4 members submit three ranked topic preferences and are matched with an expert faculty guide.",
+    "keywords": ["project guide", "supervisor", "final year project", "capstone"],
+    "source": "Sample Faculty Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-135",
+    "category": "Faculty information",
+    "topic": "Faculty Research",
+    "question": "What research areas are faculty members actively working on?",
+    "alternative_questions": [
+      "Can undergraduate students join faculty research?",
+      "College research centers and grants",
+      "Publications and patents by faculty"
+    ],
+    "answer": "Faculty actively conduct funded research in Natural Language Processing, Healthcare AI, Smart Grids, Sustainable Materials, and Cybersecurity, and regularly co-author conference and journal papers with undergraduate students (sample data).",
+    "keywords": ["research", "grants", "publications", "patents", "NLP", "AI"],
+    "source": "Sample Research Cell 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-136",
+    "category": "Faculty information",
+    "topic": "Faculty Feedback",
+    "question": "Can students give feedback on teaching and courses?",
+    "alternative_questions": [
+      "How does student feedback on faculty work?",
+      "Anonymous course evaluation at end of semester",
+      "Teacher rating system"
+    ],
+    "answer": "Yes, anonymous mid-semester and end-semester Course & Teaching Feedback surveys are collected via the ERP Portal to continuously refine lab exercises, lecture pacing, and curriculum delivery.",
+    "keywords": ["faculty feedback", "course evaluation", "anonymous", "teaching"],
+    "source": "Sample Academic Regulations 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-137",
+    "category": "Eligibility criteria",
+    "topic": "B.Tech Eligibility",
+    "question": "What is the eligibility criteria for B.Tech?",
+    "alternative_questions": [
+      "Minimum 12th marks required for B.Tech admission",
+      "Subjects needed for engineering eligibility",
+      "Eligibility for Bachelor of Technology"
+    ],
+    "answer": "For B.Tech admission (sample eligibility), candidates must have passed 10+2 (or equivalent) with Physics and Mathematics as compulsory subjects along with Chemistry/Biotechnology/Computer Science/Biology, securing at least 45% aggregate marks (40% for reserved categories) plus a valid JEE Main, CET, or GITM-ET score.",
+    "keywords": ["B.Tech", "eligibility", "12th marks", "PCM", "45%"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-138",
+    "category": "Eligibility criteria",
+    "topic": "BBA Eligibility",
+    "question": "What is the eligibility criteria for BBA?",
+    "alternative_questions": [
+      "Who can apply for BBA?",
+      "Minimum percentage needed for BBA admission",
+      "Can science or arts students join BBA?"
+    ],
+    "answer": "Candidates from any stream (Commerce, Science, or Arts) who have passed 10+2 or equivalent with at least 45% aggregate marks (40% for reserved categories) from a recognized board are eligible to apply for BBA (sample criteria).",
+    "keywords": ["BBA", "eligibility", "10+2", "any stream", "45%"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-139",
+    "category": "Eligibility criteria",
+    "topic": "MBA Eligibility",
+    "question": "What is the eligibility criteria for MBA?",
+    "alternative_questions": [
+      "Minimum graduation marks for MBA",
+      "Required entrance exam for MBA eligibility",
+      "Who can apply for Master of Business Administration?"
+    ],
+    "answer": "To apply for MBA (sample criteria), candidates must hold a recognized Bachelor's degree of at least 3 years duration with a minimum of 50% aggregate marks (45% for reserved categories) and a valid CAT, MAT, CMAT, or PGCET score.",
+    "keywords": ["MBA", "eligibility", "graduation", "50%", "CAT", "MAT"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-140",
+    "category": "Eligibility criteria",
+    "topic": "BCA Eligibility",
+    "question": "What is the eligibility criteria for BCA?",
+    "alternative_questions": [
+      "Is Mathematics compulsory in 12th for BCA?",
+      "Minimum marks required for BCA admission",
+      "Who is eligible for Bachelor of Computer Applications?"
+    ],
+    "answer": "Applicants must have passed 10+2 (or 3-year diploma) with at least 45% aggregate marks (sample criteria). Candidates without Mathematics in 12th grade are eligible provided they complete a 2-week Mathematics Bridge Course in Semester 1.",
+    "keywords": ["BCA", "eligibility", "mathematics", "12th", "45%"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-141",
+    "category": "Eligibility criteria",
+    "topic": "M.Tech Eligibility",
+    "question": "What is the eligibility criteria for M.Tech?",
+    "alternative_questions": [
+      "Minimum B.Tech CGPA for M.Tech admission",
+      "Is GATE mandatory for M.Tech?",
+      "Eligibility for Master of Technology"
+    ],
+    "answer": "Candidates must hold a B.E./B.Tech degree in a relevant engineering discipline with at least 50% aggregate marks (45% for reserved categories) and a valid GATE or State PGCET score (sample criteria).",
+    "keywords": ["M.Tech", "eligibility", "GATE", "PGCET", "50%"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-142",
+    "category": "Eligibility criteria",
+    "topic": "MCA Eligibility",
+    "question": "What is the eligibility criteria for MCA?",
+    "alternative_questions": [
+      "Can B.Com or B.Sc students apply for MCA?",
+      "Minimum marks for MCA admission",
+      "Mathematics requirement for MCA"
+    ],
+    "answer": "Applicants need a recognized Bachelor's degree (such as BCA, B.Sc CS/IT, or B.E./B.Tech, or any degree with Mathematics at 10+2 or graduation level) with at least 50% aggregate marks (45% for reserved categories, sample criteria).",
+    "keywords": ["MCA", "eligibility", "BCA", "B.Sc", "mathematics", "50%"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-143",
+    "category": "Eligibility criteria",
+    "topic": "Age Limit",
+    "question": "Is there an upper age limit for undergraduate or postgraduate admission?",
+    "alternative_questions": [
+      "Age criteria for B.Tech and MBA",
+      "Can gap-year students apply for admission?",
+      "Minimum and maximum age for joining"
+    ],
+    "answer": "There is no upper age limit for admission to UG or PG programs, and gap-year applicants are welcome upon providing a standard gap affidavit (sample rule). Candidates for UG programs should have completed 17 years of age by December 31 of the admission year.",
+    "keywords": ["age limit", "gap year", "minimum age", "eligibility"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-144",
+    "category": "Eligibility criteria",
+    "topic": "Awaiting Results",
+    "question": "Can students awaiting 12th or final degree results apply?",
+    "alternative_questions": [
+      "Provisional admission before board results are out",
+      "Apply while in final semester of graduation",
+      "Applying with pending mark sheet"
+    ],
+    "answer": "Yes, students appearing for their final 10+2 or degree exams can apply for provisional admission and submit their final mark sheets before September 30 (sample deadline).",
+    "keywords": ["awaiting results", "provisional admission", "pending marksheet"],
+    "source": "Sample Admission Prospectus 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-145",
+    "category": "Contact information",
+    "topic": "Campus Address",
+    "question": "What is the address and location of the college?",
+    "alternative_questions": [
+      "Where is the college located?",
+      "Campus street address and pin code",
+      "How to visit the campus?"
+    ],
+    "answer": "Sample Campus Address: Greenfield Institute of Technology & Management, Knowledge Park Road, Sector 14, Bengaluru – 560100 (Sample Demonstration Address). Campus visits are open Monday to Saturday from 9:30 AM to 4:30 PM.",
+    "keywords": ["address", "location", "where", "campus", "visit"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-146",
+    "category": "Contact information",
+    "topic": "Admission Helpline",
+    "question": "What is the admission helpline phone number and email?",
+    "alternative_questions": [
+      "How can I contact the admission office?",
+      "Admission cell contact details",
+      "Phone number for admission enquiry"
+    ],
+    "answer": "Sample Admission Helpline: +91-80-5550-1200 / +91-98765-00100 (Mon–Sat, 9:00 AM to 5:30 PM) and email `admissions@greenfield-sample.edu` (demonstration contact details).",
+    "keywords": ["helpline", "phone number", "email", "admission office", "contact"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-147",
+    "category": "Contact information",
+    "topic": "Placement Office Contact",
+    "question": "How can companies or students contact the Placement Cell?",
+    "alternative_questions": [
+      "Placement officer email and phone",
+      "Recruiter contact information",
+      "Training and Placement Office contact"
+    ],
+    "answer": "Sample Training & Placement Cell Contact: `placements@greenfield-sample.edu` or +91-80-5550-1240, located on the 2nd Floor of the Administrative Block (demonstration contact details).",
+    "keywords": ["placement contact", "placement officer", "email", "recruiter"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-148",
+    "category": "Contact information",
+    "topic": "Hostel Warden Contact",
+    "question": "How do I contact the hostel office or chief warden?",
+    "alternative_questions": [
+      "Hostel warden phone number and email",
+      "Who to call for hostel room enquiry?",
+      "Hostel administration contact"
+    ],
+    "answer": "Sample Hostel Office Contact: `hostels@greenfield-sample.edu` or +91-80-5550-1260 (9:00 AM to 6:00 PM), with a 24/7 emergency warden desk inside both Boys and Girls Hostel Blocks.",
+    "keywords": ["hostel contact", "warden", "phone", "hostel office"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-149",
+    "category": "Contact information",
+    "topic": "Exam Cell Contact",
+    "question": "How can I contact the Examination Section for transcripts or certificates?",
+    "alternative_questions": [
+      "Controller of Examinations contact details",
+      "Where to apply for transcripts or provisional certificate?",
+      "Exam cell email and office location"
+    ],
+    "answer": "The Office of the Controller of Examinations is located on the Ground Floor of Block A and can be reached at `exams@greenfield-sample.edu` or +91-80-5550-1225 for transcripts, grade cards, and degree verification (sample contact).",
+    "keywords": ["exam cell", "transcripts", "controller of examinations", "certificates"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-150",
+    "category": "Contact information",
+    "topic": "Accounts Office Contact",
+    "question": "How do I contact the Accounts and Fee Section?",
+    "alternative_questions": [
+      "Who to email for fee receipt issues?",
+      "Accounts department phone number",
+      "Fee refund enquiry contact"
+    ],
+    "answer": "For fee receipts, scholarships, and loan bonafides, contact the Accounts Office at `accounts@greenfield-sample.edu` or +91-80-5550-1215 between 9:30 AM and 4:30 PM on working days (sample contact).",
+    "keywords": ["accounts", "fee receipt", "email", "phone", "fee section"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-151",
+    "category": "Contact information",
+    "topic": "Campus Tour",
+    "question": "Can prospective students and parents book a guided campus tour?",
+    "alternative_questions": [
+      "How to visit classrooms and labs before admission?",
+      "Schedule a campus visit",
+      "Open house days for applicants"
+    ],
+    "answer": "Yes! Prospective students and parents can book a guided 45-minute campus tour (covering labs, library, and hostels) every Tuesday, Thursday, and Saturday via the Admissions Portal or helpline (sample service).",
+    "keywords": ["campus tour", "visit", "open house", "parents"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-152",
+    "category": "Contact information",
+    "topic": "Official Website",
+    "question": "What are the official website and social portals for campus updates?",
+    "alternative_questions": [
+      "College website URL",
+      "Where are official circulars and notices posted?",
+      "Student ERP portal access"
+    ],
+    "answer": "Sample Demonstration Web Portals: `https://www.greenfield-sample.edu` for official announcements and `https://erp.greenfield-sample.edu` for student attendance, timetables, fees, and exam results.",
+    "keywords": ["website", "portal", "notices", "circulars", "ERP"],
+    "source": "Sample Campus Directory 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-153",
+    "category": "Student support",
+    "topic": "Counseling Center",
+    "question": "Is mental health counseling available for students?",
+    "alternative_questions": [
+      "Student wellness and psychologist support",
+      "Confidential counseling service on campus",
+      "Stress and anxiety support for students"
+    ],
+    "answer": "Yes, the Student Wellness & Counseling Center offers free, confidential one-on-one sessions with licensed counselors from Monday to Saturday to help students manage academic stress, homesickness, or personal challenges (sample service).",
+    "keywords": ["counseling", "mental health", "psychologist", "stress", "wellness"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-154",
+    "category": "Student support",
+    "topic": "Anti-Ragging Policy",
+    "question": "What is the anti-ragging policy on campus?",
+    "alternative_questions": [
+      "Is the campus ragging-free?",
+      "How to report ragging or harassment?",
+      "Anti-ragging helpline and committee"
+    ],
+    "answer": "The institute enforces a strict zero-tolerance Anti-Ragging Policy in accordance with UGC regulations. Freshers have dedicated mentoring wings, and a 24/7 Anti-Ragging Helpline (+91-80-5550-1999, sample number) and online grievance portal ensure immediate action.",
+    "keywords": ["anti-ragging", "ragging", "harassment", "helpline", "zero tolerance"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-155",
+    "category": "Student support",
+    "topic": "Grievance Redressal",
+    "question": "How can a student file an academic or campus grievance?",
+    "alternative_questions": [
+      "Where to submit a complaint or suggestion?",
+      "Student grievance redressal committee",
+      "Complaint box or portal"
+    ],
+    "answer": "Students can submit complaints or suggestions anonymously or openly through the Student Grievance Redressal Portal on the ERP. All grievances are acknowledged within 24 hours and resolved within 7 working days by the Grievance Committee (sample SLA).",
+    "keywords": ["grievance", "complaint", "redressal", "committee", "feedback"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-156",
+    "category": "Student support",
+    "topic": "Remedial Classes",
+    "question": "Are remedial or bridge classes provided for academically weak students?",
+    "alternative_questions": [
+      "Extra coaching for difficult subjects",
+      "Peer tutoring and academic support",
+      "Help for students who fail internal tests"
+    ],
+    "answer": "Yes, departments organize free weekly Remedial & Peer-Tutoring Sessions after regular hours for core subjects like Engineering Mathematics, Data Structures, and Circuit Theory to help students clear doubts early.",
+    "keywords": ["remedial", "extra classes", "tutoring", "weak students", "bridge"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-157",
+    "category": "Student support",
+    "topic": "Student ID Card",
+    "question": "What should I do if I lose my Student ID card?",
+    "alternative_questions": [
+      "How to apply for a duplicate ID card?",
+      "Lost college ID replacement fee",
+      "Reissue student identity card"
+    ],
+    "answer": "Report a lost ID card immediately on the Student Portal to deactivate library/hostel access, then apply for a duplicate RFID ID card at the Student Support Desk with a nominal replacement fee of INR 250 (sample fee).",
+    "keywords": ["ID card", "lost", "duplicate", "replace", "RFID"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-158",
+    "category": "Student support",
+    "topic": "Bonafide Certificate",
+    "question": "How can I obtain a Bonafide or Study Certificate?",
+    "alternative_questions": [
+      "Apply for bonafide certificate for passport or visa",
+      "How to get character or study certificate?",
+      "Online request for student bonafide"
+    ],
+    "answer": "Students can submit a digital Bonafide / Study Certificate request in the Student ERP Portal specifying the purpose (passport, scholarship, bank loan, or internship). Approved certificates are issued within 2 working days.",
+    "keywords": ["bonafide", "study certificate", "character certificate", "passport"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-159",
+    "category": "Student support",
+    "topic": "Women Cell",
+    "question": "Is there an Internal Complaints Committee (ICC) or Women Empowerment Cell?",
+    "alternative_questions": [
+      "Women safety and support cell on campus",
+      "Gender equality and ICC committee",
+      "Support services for female students"
+    ],
+    "answer": "Yes, the Women Empowerment Cell and Internal Complaints Committee (ICC) conduct gender sensitization workshops, self-defense sessions, and provide a confidential support channel for female students and staff.",
+    "keywords": ["women cell", "ICC", "female students", "safety", "complaints"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  },
+  {
+    "id": "FAQ-160",
+    "category": "Student support",
+    "topic": "International Student Cell",
+    "question": "Is there support for outstation and international students?",
+    "alternative_questions": [
+      "Help desk for foreign or out-of-state students",
+      "FRRO and visa guidance for international students",
+      "Buddy program for newcomers"
+    ],
+    "answer": "Yes, the Outstation & International Student Cell provides airport/station pickup guidance, FRRO/visa documentation support, local SIM/banking orientation, and a senior Student Buddy program during the first month.",
+    "keywords": ["international", "outstation", "FRRO", "visa", "buddy program"],
+    "source": "Sample Student Support Policy 2025-26 (Demonstration Data)",
+    "last_updated": "2025-08-15"
+  }
+]

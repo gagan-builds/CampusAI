@@ -1,0 +1,61 @@
+id,type,previous_question,question,resolved_query,expected_faq_id,predicted_faq_id,expected_category,predicted_category,status,similarity_score,response_time_ms,is_unknown,top1_correct,category_correct
+TEST-01,rephrased,,Walk me through the steps to submit an admission form at your college.,Walk me through the steps to submit an admission form at your college.,FAQ-001,FAQ-001,Admissions,Admissions,matched,0.7995,63.1,False,True,True
+TEST-02,rephrased,,By what date do I have to finish my engineering application?,By what date do I have to finish my engineering application?,FAQ-002,FAQ-002,Admissions,Admissions,matched,0.7027,13.0,False,True,True
+TEST-03,rephrased,,Which original papers should I bring for document verification?,Which original papers should I bring for document verification?,FAQ-003,FAQ-003,Admissions,Admissions,matched,0.766,13.3,False,True,True
+TEST-04,rephrased,,Can I get direct entry into second year B.Tech after completing a polytechnic diploma?,Can I get direct entry into second year B.Tech after completing a polytechnic diploma?,FAQ-005,FAQ-005,Admissions,Admissions,matched,0.8338,14.1,False,True,True
+TEST-05,rephrased,,What degree programs can students enroll in at this institute?,What degree programs can students enroll in at this institute?,FAQ-009,FAQ-009,Courses,Courses,matched,0.7758,13.8,False,True,True
+TEST-06,rephrased,,Could you share details on the Bachelor of Business Administration degree?,Could you share details on the Bachelor of Business Administration degree?,FAQ-012,FAQ-012,Courses,Courses,matched,0.874,12.4,False,True,True
+TEST-07,rephrased,,Tell me about the Information Science branch and what labs it has.,Tell me about the Information Science branch and what labs it has.,FAQ-018,FAQ-018,Departments,Departments,matched,0.7271,13.5,False,True,True
+TEST-08,rephrased,,Is it possible to switch engineering branches after finishing first year?,Is it possible to switch engineering branches after finishing first year?,FAQ-024,FAQ-024,Departments,Departments,matched,0.7191,15.8,False,True,True
+TEST-09,rephrased,,How much tuition do I pay each year for studying B.Tech?,How much tuition do I pay each year for studying B.Tech?,FAQ-025,FAQ-025,Fee structure,Fee structure,matched,0.9135,14.6,False,True,True
+TEST-10,rephrased,,Can tuition fees be split into two payments per year?,Can tuition fees be split into two payments per year?,FAQ-030,FAQ-030,Fee structure,Fee structure,matched,0.8323,15.9,False,True,True
+TEST-11,rephrased,,What marks are needed in 12th standard to win a merit fee waiver?,What marks are needed in 12th standard to win a merit fee waiver?,FAQ-034,FAQ-034,Scholarships,Scholarships,matched,0.6291,14.7,False,True,True
+TEST-12,rephrased,,Do hostel rooms have air conditioning and single occupancy choices?,Do hostel rooms have air conditioning and single occupancy choices?,FAQ-042,FAQ-042,Hostel facilities,Hostel facilities,matched,0.7348,16.9,False,True,True
+TEST-13,rephrased,,What time must hostel residents return inside the campus at night?,What time must hostel residents return inside the campus at night?,FAQ-044,FAQ-044,Hostel facilities,Hostel facilities,matched,0.6888,12.3,False,True,True
+TEST-14,rephrased,,How far is the nearest metro station from the college campus?,How far is the nearest metro station from the college campus?,FAQ-052,FAQ-052,Transportation,Transportation,matched,0.6746,10.9,False,True,True
+TEST-15,rephrased,,What salary packages do graduates typically receive during campus recruitment?,What salary packages do graduates typically receive during campus recruitment?,FAQ-059,FAQ-059,Placements,Placements,matched,0.7768,16.8,False,True,True
+TEST-16,rephrased,,Do companies convert final semester interns into permanent full-time employees?,Do companies convert final semester interns into permanent full-time employees?,FAQ-069,FAQ-069,Internships,Internships,matched,0.8975,13.9,False,True,True
+TEST-17,rephrased,,How are internal CIE and external SEE marks split in a subject?,How are internal CIE and external SEE marks split in a subject?,FAQ-073,FAQ-073,Examination,Examination,matched,0.7097,15.0,False,True,True
+TEST-18,rephrased,,Can low attendance due to hospitalization be excused or condoned?,Can low attendance due to hospitalization be excused or condoned?,FAQ-082,FAQ-082,Attendance,Attendance,matched,0.7541,14.4,False,True,True
+TEST-19,rephrased,,Are IEEE Xplore and Springer journals accessible through the library?,Are IEEE Xplore and Springer journals accessible through the library?,FAQ-091,FAQ-091,Library,Library,matched,0.7296,10.3,False,True,True
+TEST-20,rephrased,,What strict rules does the college enforce against ragging on campus?,What strict rules does the college enforce against ragging on campus?,FAQ-154,FAQ-154,Student support,Student support,matched,0.8482,15.7,False,True,True
+TEST-21,spelling_mistake,,What are the hostal mess and food facilties?,What are the hostal mess and food facilties?,FAQ-043,FAQ-043,Hostel facilities,Hostel facilities,matched,0.8604,16.1,False,True,True
+TEST-22,spelling_mistake,,Tell me about campuss placments and top recruiters,Tell me about campuss placments and top recruiters,FAQ-057,FAQ-057,Placements,Placements,matched,0.7293,13.8,False,True,True
+TEST-23,spelling_mistake,,What scholrships are avilable for EWS studnts?,What scholrships are avilable for EWS studnts?,FAQ-036,FAQ-033,Scholarships,Scholarships,matched,0.8195,14.4,False,False,True
+TEST-24,spelling_mistake,,Minumum attendnce requird to sit for semster exams?,Minumum attendnce requird to sit for semster exams?,FAQ-081,FAQ-081,Attendance,Attendance,matched,0.8004,17.5,False,True,True
+TEST-25,spelling_mistake,,Whre can I get previus year questin papers in librry?,Whre can I get previus year questin papers in librry?,FAQ-096,FAQ-096,Library,Library,matched,0.825,18.2,False,True,True
+TEST-26,spelling_mistake,,Dose the colledge have a gymnasiam for studnts?,Dose the colledge have a gymnasiam for studnts?,FAQ-106,FAQ-106,Sports,Sports,matched,0.8736,17.6,False,True,True
+TEST-27,spelling_mistake,,How do I aply for a colledge bus pas?,How do I aply for a colledge bus pas?,FAQ-055,FAQ-055,Transportation,Transportation,matched,0.8073,11.8,False,True,True
+TEST-28,spelling_mistake,,Is thare mental helth counsling on campuss?,Is thare mental helth counsling on campuss?,FAQ-153,FAQ-153,Student support,Student support,matched,0.807,14.4,False,True,True
+TEST-29,spelling_mistake,,What is the eligibilty critria for MBA admision?,What is the eligibilty critria for MBA admision?,FAQ-139,FAQ-139,Eligibility criteria,Eligibility criteria,matched,0.974,16.2,False,True,True
+TEST-30,spelling_mistake,,How to contact admision helplin phone numbr?,How to contact admision helplin phone numbr?,FAQ-146,FAQ-146,Contact information,Contact information,matched,0.901,15.3,False,True,True
+TEST-31,short,,B.Tech duration?,B.Tech duration?,FAQ-011,FAQ-011,Courses,Courses,matched,0.933,9.5,False,True,True
+TEST-32,short,,Library hours?,Library hours?,FAQ-089,FAQ-089,Library,Library,matched,0.6686,10.5,False,True,True
+TEST-33,short,,College bus fees?,College bus fees?,FAQ-050,FAQ-050,Transportation,Transportation,matched,0.953,11.7,False,True,True
+TEST-34,short,,B.Tech fees?,B.Tech fees?,FAQ-025,FAQ-025,Fee structure,Fee structure,matched,0.8596,12.4,False,True,True
+TEST-35,short,,Hostel Wi-Fi?,Hostel Wi-Fi?,FAQ-045,FAQ-045,Hostel facilities,Hostel facilities,matched,0.889,10.3,False,True,True
+TEST-36,short,,Campus address?,Campus address?,FAQ-145,FAQ-145,Contact information,Contact information,matched,0.8362,10.3,False,True,True
+TEST-37,short,,Exam revaluation?,Exam revaluation?,FAQ-076,FAQ-076,Examination,Examination,matched,0.6759,9.8,False,True,True
+TEST-38,short,,Student clubs?,Student clubs?,FAQ-113,FAQ-113,Cultural activities,Cultural activities,matched,0.7926,10.5,False,True,True
+TEST-39,short,,Internship stipend?,Internship stipend?,FAQ-067,FAQ-067,Internships,Internships,matched,0.8984,11.9,False,True,True
+TEST-40,short,,College timings?,College timings?,FAQ-122,FAQ-122,Academic calendar,Academic calendar,matched,0.758,11.4,False,True,True
+TEST-41,follow_up,Tell me about B.Tech.,What is its duration?,What is B.Tech duration?,FAQ-011,FAQ-011,Courses,Courses,matched,0.9579,15.9,False,True,True
+TEST-42,follow_up,Tell me about B.Tech.,What about its eligibility?,What about B.Tech eligibility?,FAQ-137,FAQ-137,Eligibility criteria,Eligibility criteria,matched,0.9092,16.8,False,True,True
+TEST-43,follow_up,Tell me about B.Tech.,How much are its fees?,How much are B.Tech fees?,FAQ-025,FAQ-025,Fee structure,Fee structure,matched,0.843,18.7,False,True,True
+TEST-44,follow_up,Tell me about MBA.,What is the eligibility criteria for it?,What is the eligibility criteria for MBA?,FAQ-139,FAQ-139,Eligibility criteria,Eligibility criteria,matched,1.0,20.5,False,True,True
+TEST-45,follow_up,Tell me about BBA.,How can I meet its eligibility?,How can I meet BBA eligibility?,FAQ-138,FAQ-138,Eligibility criteria,Eligibility criteria,matched,0.8557,16.0,False,True,True
+TEST-46,follow_up,Tell me about BCA.,What is the eligibility for this course?,What is the eligibility for BCA?,FAQ-140,FAQ-140,Eligibility criteria,Eligibility criteria,matched,0.9682,20.9,False,True,True
+TEST-47,follow_up,Tell me about M.Tech.,Tell me its eligibility criteria.,Tell me M.Tech eligibility criteria.,FAQ-141,FAQ-141,Eligibility criteria,Eligibility criteria,matched,0.9519,17.0,False,True,True
+TEST-48,follow_up,Tell me about MCA.,What is its eligibility?,What is MCA eligibility?,FAQ-142,FAQ-142,Eligibility criteria,Eligibility criteria,matched,0.9473,15.9,False,True,True
+TEST-49,follow_up,What are the hostel facilities?,How much does it cost?,How much does Hostel cost?,FAQ-028,FAQ-028,Fee structure,Fee structure,matched,0.9361,18.6,False,True,True
+TEST-50,follow_up,Does the college provide bus transportation?,What are the fees for it?,What are the fees for Bus Transportation?,FAQ-050,FAQ-050,Transportation,Transportation,matched,0.8226,18.7,False,True,True
+TEST-51,unrelated,,What is the weather forecast in London tomorrow?,What is the weather forecast in London tomorrow?,NONE,NONE,Unknown,Unknown,fallback,0.3098,16.0,True,True,True
+TEST-52,unrelated,,Who won the FIFA World Cup in 2018?,Who won the FIFA World Cup in 2018?,NONE,NONE,Unknown,Unknown,fallback,0.2776,11.4,True,True,True
+TEST-53,unrelated,,Can you give me a recipe for chocolate chip cookies?,Can you give me a recipe for chocolate chip cookies?,NONE,NONE,Unknown,Unknown,fallback,0.2069,17.7,True,True,True
+TEST-54,unrelated,,What is the current price of Bitcoin in US dollars?,What is the current price of Bitcoin in US dollars?,NONE,NONE,Unknown,Unknown,fallback,0.3827,15.7,True,True,True
+TEST-55,unrelated,,Write a poem about a blue butterfly flying over mountains.,Write a poem about a blue butterfly flying over mountains.,NONE,NONE,Unknown,Unknown,fallback,0.1873,17.5,True,True,True
+TEST-56,unrelated,,How do I fix a flat tire on a mountain bike?,How do I fix a flat tire on a mountain bike?,NONE,NONE,Unknown,Unknown,fallback,0.1809,12.0,True,True,True
+TEST-57,unrelated,,Who directed the movie Inception?,Who directed the movie Inception?,NONE,NONE,Unknown,Unknown,fallback,0.2517,16.3,True,True,True
+TEST-58,unrelated,,What is the capital city of Brazil?,What is the capital city of Brazil?,NONE,NONE,Unknown,Unknown,fallback,0.2874,15.6,True,True,True
+TEST-59,unrelated,,Recommend a good DSLR camera for wildlife photography.,Recommend a good DSLR camera for wildlife photography.,NONE,NONE,Unknown,Unknown,fallback,0.2397,16.5,True,True,True
+TEST-60,unrelated,,Explain how photosynthesis works in green leaves.,Explain how photosynthesis works in green leaves.,NONE,NONE,Unknown,Unknown,fallback,0.3866,21.2,True,True,True

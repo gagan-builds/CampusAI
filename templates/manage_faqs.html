@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage FAQs — CampusAI Admin</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/logo.svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}" />
+</head>
+<body data-admin-page="faqs">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="/admin/dashboard" class="admin-brand">
+        <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="CampusAI" width="28" height="28" />
+        <div>
+          <div class="admin-brand-title">CampusAI</div>
+          <div class="admin-brand-sub">Admin Console</div>
+        </div>
+      </a>
+
+      <nav class="admin-nav">
+        <a href="/admin/dashboard" class="admin-nav-link">
+          <i data-lucide="bar-chart-3"></i><span>Dashboard</span>
+        </a>
+        <a href="/admin/faqs" class="admin-nav-link active">
+          <i data-lucide="book-open"></i><span>Manage FAQs</span>
+        </a>
+        <a href="/admin/logs" class="admin-nav-link">
+          <i data-lucide="scroll-text"></i><span>Logs &amp; Unanswered</span>
+        </a>
+        <a href="/" class="admin-nav-link">
+          <i data-lucide="message-square"></i><span>Open Chatbot</span>
+        </a>
+      </nav>
+
+      <div class="admin-sidebar-footer">
+        <div class="admin-user-pill">Signed in as <strong>{{ admin_username }}</strong></div>
+        <button id="adminLogoutBtn" type="button" class="btn btn-sm">
+          <i data-lucide="log-out"></i><span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <h1>Manage FAQs</h1>
+        <div class="topbar-actions">
+          <button id="adminThemeBtn" type="button" class="btn btn-sm">
+            <i data-lucide="moon"></i><span>Theme</span>
+          </button>
+          <a href="/api/admin/export/faqs" class="btn btn-sm">
+            <i data-lucide="download"></i><span>Export JSON</span>
+          </a>
+          <button id="refreshEmbeddingsBtn" type="button" class="btn btn-sm">
+            <i data-lucide="refresh-cw"></i><span>Refresh Embeddings</span>
+          </button>
+          <button id="addFaqBtn" type="button" class="btn btn-primary btn-sm">
+            <i data-lucide="plus"></i><span>Add FAQ</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="admin-content">
+        <div class="panel-card">
+          <div class="panel-header">
+            <h2>Knowledge Base (<span id="faqCountLabel">0</span> FAQs)</h2>
+            <div class="toolbar-filters">
+              <input
+                id="faqSearchInput"
+                type="text"
+                class="form-control"
+                style="width: 240px;"
+                placeholder="Search question, topic, keywords..."
+              />
+              <select id="faqCategoryFilter" class="form-control" style="width: 200px;">
+                <option value="all">All Categories</option>
+                {% for cat in categories %}
+                <option value="{{ cat }}">{{ cat }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Category</th>
+                  <th>Topic</th>
+                  <th>Question</th>
+                  <th>Answer</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="faqsTableBody">
+                <tr><td colspan="6">Loading FAQs...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Add/Edit FAQ Modal -->
+  <div id="faqModal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="faqModalTitle">Add New FAQ</h3>
+        <button id="closeFaqModalBtn" type="button" class="btn btn-sm">Close</button>
+      </div>
+      <form id="faqForm">
+        <div class="modal-body">
+          <input type="hidden" id="faqEditId" />
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="faqCategory">Category *</label>
+              <input id="faqCategory" type="text" class="form-control" list="categorySuggestions" required />
+              <datalist id="categorySuggestions">
+                {% for cat in categories %}
+                <option value="{{ cat }}"></option>
+                {% endfor %}
+              </datalist>
+            </div>
+            <div class="form-group">
+              <label for="faqTopic">Topic *</label>
+              <input id="faqTopic" type="text" class="form-control" placeholder="e.g., B.Tech, Hostel Wi-Fi" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="faqQuestion">Question *</label>
+            <input id="faqQuestion" type="text" class="form-control" required />
+          </div>
+
+          <div class="form-group">
+            <label for="faqAnswer">Answer *</label>
+            <textarea id="faqAnswer" class="form-control" rows="4" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="faqVariations">Alternative Questions (one per line)</label>
+            <textarea id="faqVariations" class="form-control" rows="3" placeholder="Optional rephrased variations..."></textarea>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="faqKeywords">Keywords (comma-separated)</label>
+              <input id="faqKeywords" type="text" class="form-control" placeholder="fees, btech, tuition" />
+            </div>
+            <div class="form-group">
+              <label for="faqSource">Source</label>
+              <input id="faqSource" type="text" class="form-control" value="Sample Campus Handbook (Admin Added)" />
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelFaqModalBtn" type="button" class="btn">Cancel</button>
+          <button id="saveFaqBtn" type="submit" class="btn btn-primary">Save FAQ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Delete Confirmation Modal -->
+  <div id="deleteConfirmModal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card small">
+      <div class="modal-header">
+        <h3>Confirm Deletion</h3>
+        <button id="closeDeleteModalBtn" type="button" class="btn btn-sm">Close</button>
+      </div>
+      <div class="modal-body">
+        <p id="deleteConfirmText">Are you sure you want to delete this FAQ? AI embeddings will be rebuilt automatically.</p>
+      </div>
+      <div class="modal-footer">
+        <button id="cancelDeleteBtn" type="button" class="btn">Cancel</button>
+        <button id="confirmDeleteBtn" type="button" class="btn btn-danger">Delete FAQ</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>

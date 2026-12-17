@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Database & Generated Model Cache
+database/*.db
+database/*.sqlite*
+models/*.npy
+models/embeddings_meta.json
+models/nltk_data/
+
+# Evaluation outputs (tracked for project report & graphs)
+# results/*.csv
+# results/*.json
+# results/graphs/*.png
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/

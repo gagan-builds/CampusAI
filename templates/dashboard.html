@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics Dashboard — CampusAI Admin</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/logo.svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}" />
+</head>
+<body data-admin-page="dashboard">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="/admin/dashboard" class="admin-brand">
+        <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="CampusAI" width="28" height="28" />
+        <div>
+          <div class="admin-brand-title">CampusAI</div>
+          <div class="admin-brand-sub">Admin Console</div>
+        </div>
+      </a>
+
+      <nav class="admin-nav">
+        <a href="/admin/dashboard" class="admin-nav-link active">
+          <i data-lucide="bar-chart-3"></i><span>Dashboard</span>
+        </a>
+        <a href="/admin/faqs" class="admin-nav-link">
+          <i data-lucide="book-open"></i><span>Manage FAQs</span>
+        </a>
+        <a href="/admin/logs" class="admin-nav-link">
+          <i data-lucide="scroll-text"></i><span>Logs &amp; Unanswered</span>
+        </a>
+        <a href="/" class="admin-nav-link">
+          <i data-lucide="message-square"></i><span>Open Chatbot</span>
+        </a>
+      </nav>
+
+      <div class="admin-sidebar-footer">
+        <div class="admin-user-pill">Signed in as <strong>{{ admin_username }}</strong></div>
+        <button id="adminLogoutBtn" type="button" class="btn btn-sm">
+          <i data-lucide="log-out"></i><span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <h1>Analytics Dashboard</h1>
+        <div class="topbar-actions">
+          <button id="adminThemeBtn" type="button" class="btn btn-sm">
+            <i data-lucide="moon"></i><span>Theme</span>
+          </button>
+          <button id="refreshEmbeddingsBtn" type="button" class="btn btn-primary btn-sm">
+            <i data-lucide="refresh-cw"></i><span>Refresh AI Embeddings</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="admin-content">
+        <!-- KPI Cards (populated from SQLite via /api/admin/analytics) -->
+        <section class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Total Conversations</div>
+            <div id="kpiConversations" class="kpi-value">—</div>
+            <div class="kpi-sub">Active &amp; archived sessions</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Total Questions Asked</div>
+            <div id="kpiQuestions" class="kpi-value">—</div>
+            <div class="kpi-sub">All user queries logged</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Successfully Matched</div>
+            <div id="kpiMatched" class="kpi-value">—</div>
+            <div class="kpi-sub">High-confidence FAQ matches</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Unanswered Questions</div>
+            <div id="kpiUnanswered" class="kpi-value">—</div>
+            <div id="kpiPendingReview" class="kpi-sub">Pending review: —</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Average Similarity Score</div>
+            <div id="kpiSimilarity" class="kpi-value">—</div>
+            <div class="kpi-sub">Cosine similarity (0.0 – 1.0)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Average Response Time</div>
+            <div id="kpiResponseTime" class="kpi-value">—</div>
+            <div class="kpi-sub">End-to-end NLP latency</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">User Feedback</div>
+            <div id="kpiFeedback" class="kpi-value">—</div>
+            <div id="kpiFeedbackDetail" class="kpi-sub">Thumbs up / down</div>
+          </div>
+        </section>
+
+        <!-- Charts -->
+        <section class="charts-grid">
+          <div class="chart-card wide">
+            <h2>Daily Chatbot Usage</h2>
+            <div class="chart-box"><canvas id="dailyUsageChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h2>Most Frequently Asked Questions</h2>
+            <div class="chart-box"><canvas id="topFaqsChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h2>Category-wise Question Distribution</h2>
+            <div class="chart-box"><canvas id="categoryChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h2>Answered vs Unanswered Questions</h2>
+            <div class="chart-box"><canvas id="answeredChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h2>User Satisfaction</h2>
+            <div class="chart-box"><canvas id="satisfactionChart"></canvas></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>

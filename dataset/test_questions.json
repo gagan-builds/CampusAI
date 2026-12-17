@@ -1,0 +1,492 @@
+[
+  {
+    "id": "TEST-01",
+    "type": "rephrased",
+    "question": "Walk me through the steps to submit an admission form at your college.",
+    "expected_faq_id": "FAQ-001",
+    "expected_category": "Admissions",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-02",
+    "type": "rephrased",
+    "question": "By what date do I have to finish my engineering application?",
+    "expected_faq_id": "FAQ-002",
+    "expected_category": "Admissions",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-03",
+    "type": "rephrased",
+    "question": "Which original papers should I bring for document verification?",
+    "expected_faq_id": "FAQ-003",
+    "expected_category": "Admissions",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-04",
+    "type": "rephrased",
+    "question": "Can I get direct entry into second year B.Tech after completing a polytechnic diploma?",
+    "expected_faq_id": "FAQ-005",
+    "expected_category": "Admissions",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-05",
+    "type": "rephrased",
+    "question": "What degree programs can students enroll in at this institute?",
+    "expected_faq_id": "FAQ-009",
+    "expected_category": "Courses",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-06",
+    "type": "rephrased",
+    "question": "Could you share details on the Bachelor of Business Administration degree?",
+    "expected_faq_id": "FAQ-012",
+    "expected_category": "Courses",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-07",
+    "type": "rephrased",
+    "question": "Tell me about the Information Science branch and what labs it has.",
+    "expected_faq_id": "FAQ-018",
+    "expected_category": "Departments",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-08",
+    "type": "rephrased",
+    "question": "Is it possible to switch engineering branches after finishing first year?",
+    "expected_faq_id": "FAQ-024",
+    "expected_category": "Departments",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-09",
+    "type": "rephrased",
+    "question": "How much tuition do I pay each year for studying B.Tech?",
+    "expected_faq_id": "FAQ-025",
+    "expected_category": "Fee structure",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-10",
+    "type": "rephrased",
+    "question": "Can tuition fees be split into two payments per year?",
+    "expected_faq_id": "FAQ-030",
+    "expected_category": "Fee structure",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-11",
+    "type": "rephrased",
+    "question": "What marks are needed in 12th standard to win a merit fee waiver?",
+    "expected_faq_id": "FAQ-034",
+    "expected_category": "Scholarships",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-12",
+    "type": "rephrased",
+    "question": "Do hostel rooms have air conditioning and single occupancy choices?",
+    "expected_faq_id": "FAQ-042",
+    "expected_category": "Hostel facilities",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-13",
+    "type": "rephrased",
+    "question": "What time must hostel residents return inside the campus at night?",
+    "expected_faq_id": "FAQ-044",
+    "expected_category": "Hostel facilities",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-14",
+    "type": "rephrased",
+    "question": "How far is the nearest metro station from the college campus?",
+    "expected_faq_id": "FAQ-052",
+    "expected_category": "Transportation",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-15",
+    "type": "rephrased",
+    "question": "What salary packages do graduates typically receive during campus recruitment?",
+    "expected_faq_id": "FAQ-059",
+    "expected_category": "Placements",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-16",
+    "type": "rephrased",
+    "question": "Do companies convert final semester interns into permanent full-time employees?",
+    "expected_faq_id": "FAQ-069",
+    "expected_category": "Internships",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-17",
+    "type": "rephrased",
+    "question": "How are internal CIE and external SEE marks split in a subject?",
+    "expected_faq_id": "FAQ-073",
+    "expected_category": "Examination",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-18",
+    "type": "rephrased",
+    "question": "Can low attendance due to hospitalization be excused or condoned?",
+    "expected_faq_id": "FAQ-082",
+    "expected_category": "Attendance",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-19",
+    "type": "rephrased",
+    "question": "Are IEEE Xplore and Springer journals accessible through the library?",
+    "expected_faq_id": "FAQ-091",
+    "expected_category": "Library",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-20",
+    "type": "rephrased",
+    "question": "What strict rules does the college enforce against ragging on campus?",
+    "expected_faq_id": "FAQ-154",
+    "expected_category": "Student support",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-21",
+    "type": "spelling_mistake",
+    "question": "What are the hostal mess and food facilties?",
+    "expected_faq_id": "FAQ-043",
+    "expected_category": "Hostel facilities",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-22",
+    "type": "spelling_mistake",
+    "question": "Tell me about campuss placments and top recruiters",
+    "expected_faq_id": "FAQ-057",
+    "expected_category": "Placements",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-23",
+    "type": "spelling_mistake",
+    "question": "What scholrships are avilable for EWS studnts?",
+    "expected_faq_id": "FAQ-036",
+    "expected_category": "Scholarships",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-24",
+    "type": "spelling_mistake",
+    "question": "Minumum attendnce requird to sit for semster exams?",
+    "expected_faq_id": "FAQ-081",
+    "expected_category": "Attendance",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-25",
+    "type": "spelling_mistake",
+    "question": "Whre can I get previus year questin papers in librry?",
+    "expected_faq_id": "FAQ-096",
+    "expected_category": "Library",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-26",
+    "type": "spelling_mistake",
+    "question": "Dose the colledge have a gymnasiam for studnts?",
+    "expected_faq_id": "FAQ-106",
+    "expected_category": "Sports",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-27",
+    "type": "spelling_mistake",
+    "question": "How do I aply for a colledge bus pas?",
+    "expected_faq_id": "FAQ-055",
+    "expected_category": "Transportation",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-28",
+    "type": "spelling_mistake",
+    "question": "Is thare mental helth counsling on campuss?",
+    "expected_faq_id": "FAQ-153",
+    "expected_category": "Student support",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-29",
+    "type": "spelling_mistake",
+    "question": "What is the eligibilty critria for MBA admision?",
+    "expected_faq_id": "FAQ-139",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-30",
+    "type": "spelling_mistake",
+    "question": "How to contact admision helplin phone numbr?",
+    "expected_faq_id": "FAQ-146",
+    "expected_category": "Contact information",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-31",
+    "type": "short",
+    "question": "B.Tech duration?",
+    "expected_faq_id": "FAQ-011",
+    "expected_category": "Courses",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-32",
+    "type": "short",
+    "question": "Library hours?",
+    "expected_faq_id": "FAQ-089",
+    "expected_category": "Library",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-33",
+    "type": "short",
+    "question": "College bus fees?",
+    "expected_faq_id": "FAQ-050",
+    "expected_category": "Transportation",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-34",
+    "type": "short",
+    "question": "B.Tech fees?",
+    "expected_faq_id": "FAQ-025",
+    "expected_category": "Fee structure",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-35",
+    "type": "short",
+    "question": "Hostel Wi-Fi?",
+    "expected_faq_id": "FAQ-045",
+    "expected_category": "Hostel facilities",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-36",
+    "type": "short",
+    "question": "Campus address?",
+    "expected_faq_id": "FAQ-145",
+    "expected_category": "Contact information",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-37",
+    "type": "short",
+    "question": "Exam revaluation?",
+    "expected_faq_id": "FAQ-076",
+    "expected_category": "Examination",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-38",
+    "type": "short",
+    "question": "Student clubs?",
+    "expected_faq_id": "FAQ-113",
+    "expected_category": "Cultural activities",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-39",
+    "type": "short",
+    "question": "Internship stipend?",
+    "expected_faq_id": "FAQ-067",
+    "expected_category": "Internships",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-40",
+    "type": "short",
+    "question": "College timings?",
+    "expected_faq_id": "FAQ-122",
+    "expected_category": "Academic calendar",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-41",
+    "type": "follow_up",
+    "previous_question": "Tell me about B.Tech.",
+    "question": "What is its duration?",
+    "expected_faq_id": "FAQ-011",
+    "expected_category": "Courses",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-42",
+    "type": "follow_up",
+    "previous_question": "Tell me about B.Tech.",
+    "question": "What about its eligibility?",
+    "expected_faq_id": "FAQ-137",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-43",
+    "type": "follow_up",
+    "previous_question": "Tell me about B.Tech.",
+    "question": "How much are its fees?",
+    "expected_faq_id": "FAQ-025",
+    "expected_category": "Fee structure",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-44",
+    "type": "follow_up",
+    "previous_question": "Tell me about MBA.",
+    "question": "What is the eligibility criteria for it?",
+    "expected_faq_id": "FAQ-139",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-45",
+    "type": "follow_up",
+    "previous_question": "Tell me about BBA.",
+    "question": "How can I meet its eligibility?",
+    "expected_faq_id": "FAQ-138",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-46",
+    "type": "follow_up",
+    "previous_question": "Tell me about BCA.",
+    "question": "What is the eligibility for this course?",
+    "expected_faq_id": "FAQ-140",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-47",
+    "type": "follow_up",
+    "previous_question": "Tell me about M.Tech.",
+    "question": "Tell me its eligibility criteria.",
+    "expected_faq_id": "FAQ-141",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-48",
+    "type": "follow_up",
+    "previous_question": "Tell me about MCA.",
+    "question": "What is its eligibility?",
+    "expected_faq_id": "FAQ-142",
+    "expected_category": "Eligibility criteria",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-49",
+    "type": "follow_up",
+    "previous_question": "What are the hostel facilities?",
+    "question": "How much does it cost?",
+    "expected_faq_id": "FAQ-028",
+    "expected_category": "Fee structure",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-50",
+    "type": "follow_up",
+    "previous_question": "Does the college provide bus transportation?",
+    "question": "What are the fees for it?",
+    "expected_faq_id": "FAQ-050",
+    "expected_category": "Transportation",
+    "is_unknown": false
+  },
+  {
+    "id": "TEST-51",
+    "type": "unrelated",
+    "question": "What is the weather forecast in London tomorrow?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-52",
+    "type": "unrelated",
+    "question": "Who won the FIFA World Cup in 2018?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-53",
+    "type": "unrelated",
+    "question": "Can you give me a recipe for chocolate chip cookies?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-54",
+    "type": "unrelated",
+    "question": "What is the current price of Bitcoin in US dollars?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-55",
+    "type": "unrelated",
+    "question": "Write a poem about a blue butterfly flying over mountains.",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-56",
+    "type": "unrelated",
+    "question": "How do I fix a flat tire on a mountain bike?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-57",
+    "type": "unrelated",
+    "question": "Who directed the movie Inception?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-58",
+    "type": "unrelated",
+    "question": "What is the capital city of Brazil?",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-59",
+    "type": "unrelated",
+    "question": "Recommend a good DSLR camera for wildlife photography.",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  },
+  {
+    "id": "TEST-60",
+    "type": "unrelated",
+    "question": "Explain how photosynthesis works in green leaves.",
+    "expected_faq_id": null,
+    "expected_category": "Unknown",
+    "is_unknown": true
+  }
+]

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interaction Logs &amp; Unanswered Questions — CampusAI Admin</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/logo.svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}" />
+</head>
+<body data-admin-page="logs">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="/admin/dashboard" class="admin-brand">
+        <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="CampusAI" width="28" height="28" />
+        <div>
+          <div class="admin-brand-title">CampusAI</div>
+          <div class="admin-brand-sub">Admin Console</div>
+        </div>
+      </a>
+
+      <nav class="admin-nav">
+        <a href="/admin/dashboard" class="admin-nav-link">
+          <i data-lucide="bar-chart-3"></i><span>Dashboard</span>
+        </a>
+        <a href="/admin/faqs" class="admin-nav-link">
+          <i data-lucide="book-open"></i><span>Manage FAQs</span>
+        </a>
+        <a href="/admin/logs" class="admin-nav-link active">
+          <i data-lucide="scroll-text"></i><span>Logs &amp; Unanswered</span>
+        </a>
+        <a href="/" class="admin-nav-link">
+          <i data-lucide="message-square"></i><span>Open Chatbot</span>
+        </a>
+      </nav>
+
+      <div class="admin-sidebar-footer">
+        <div class="admin-user-pill">Signed in as <strong>{{ admin_username }}</strong></div>
+        <button id="adminLogoutBtn" type="button" class="btn btn-sm">
+          <i data-lucide="log-out"></i><span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <h1>Interaction Logs &amp; Unanswered Questions</h1>
+        <div class="topbar-actions">
+          <button id="adminThemeBtn" type="button" class="btn btn-sm">
+            <i data-lucide="moon"></i><span>Theme</span>
+          </button>
+          <a href="/api/admin/export/logs" class="btn btn-primary btn-sm">
+            <i data-lucide="download"></i><span>Export Logs CSV</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="admin-content">
+        <!-- Unanswered Questions Panel -->
+        <div class="panel-card">
+          <div class="panel-header">
+            <h2>Unanswered / Low-Confidence Questions</h2>
+            <div class="toolbar-filters">
+              <select id="unansweredStatusFilter" class="form-control" style="width: 170px;">
+                <option value="pending">Pending</option>
+                <option value="resolved">Resolved</option>
+                <option value="dismissed">Dismissed</option>
+                <option value="all">All Statuses</option>
+              </select>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Question</th>
+                  <th>Similarity</th>
+                  <th>Status</th>
+                  <th>Timestamp</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="unansweredTableBody">
+                <tr><td colspan="6">Loading unanswered questions...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Interaction Logs Panel -->
+        <div class="panel-card">
+          <div class="panel-header">
+            <h2>Recent Chat Interaction Logs</h2>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Timestamp</th>
+                  <th>User Message</th>
+                  <th>Matched FAQ</th>
+                  <th>Similarity</th>
+                  <th>Latency</th>
+                  <th>Feedback</th>
+                </tr>
+              </thead>
+              <tbody id="logsTableBody">
+                <tr><td colspan="6">Loading interaction logs...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Convert Unanswered Question to FAQ Modal -->
+  <div id="convertModal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Convert Unanswered Question to FAQ</h3>
+        <button id="closeConvertModalBtn" type="button" class="btn btn-sm">Close</button>
+      </div>
+      <form id="convertForm">
+        <div class="modal-body">
+          <input type="hidden" id="convertItemId" />
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="convCategory">Category *</label>
+              <input id="convCategory" type="text" class="form-control" placeholder="e.g., Admissions, Campus facilities" required />
+            </div>
+            <div class="form-group">
+              <label for="convTopic">Topic *</label>
+              <input id="convTopic" type="text" class="form-control" placeholder="e.g., Student Portal" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="convQuestion">Question *</label>
+            <input id="convQuestion" type="text" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="convAnswer">Answer *</label>
+            <textarea id="convAnswer" class="form-control" rows="4" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="convKeywords">Keywords (comma-separated)</label>
+            <input id="convKeywords" type="text" class="form-control" />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelConvertBtn" type="button" class="btn">Cancel</button>
+          <button id="submitConvertBtn" type="submit" class="btn btn-primary">Create FAQ &amp; Resolve</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>

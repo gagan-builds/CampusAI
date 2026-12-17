@@ -1,0 +1,50 @@
+{
+  "total_test_questions": 60,
+  "in_scope_questions": 50,
+  "unknown_questions": 10,
+  "high_threshold": 0.62,
+  "medium_threshold": 0.45,
+  "top1_retrieval_accuracy_in_scope": 0.98,
+  "overall_accuracy": 0.9833,
+  "category_accuracy": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_score_weighted": 1.0,
+  "precision_macro": 1.0,
+  "recall_macro": 1.0,
+  "f1_score_macro": 1.0,
+  "unknown_detection_rate": 1.0,
+  "avg_response_time_ms": 15.55,
+  "breakdown_by_type": {
+    "follow_up": {
+      "count": 10,
+      "accuracy": 1.0,
+      "avg_similarity": 0.9192,
+      "avg_response_ms": 17.9
+    },
+    "rephrased": {
+      "count": 20,
+      "accuracy": 1.0,
+      "avg_similarity": 0.7693,
+      "avg_response_ms": 16.52
+    },
+    "short": {
+      "count": 10,
+      "accuracy": 1.0,
+      "avg_similarity": 0.8264,
+      "avg_response_ms": 10.83
+    },
+    "spelling_mistake": {
+      "count": 10,
+      "accuracy": 0.9,
+      "avg_similarity": 0.8398,
+      "avg_response_ms": 15.53
+    },
+    "unrelated": {
+      "count": 10,
+      "accuracy": 1.0,
+      "avg_similarity": 0.2711,
+      "avg_response_ms": 15.99
+    }
+  }
+}

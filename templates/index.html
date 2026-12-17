@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusAI — Intelligent College Enquiry Chatbot</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/logo.svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile backdrop -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Chat Sidebar">
+      <div class="sidebar-header">
+        <a href="/" class="brand-logo">
+          <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="CampusAI logo" width="28" height="28" />
+          <div class="brand-text">
+            <span class="brand-name">CampusAI</span>
+            <span class="brand-sub">College Enquiry</span>
+          </div>
+        </a>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Close sidebar">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="newChatBtn" class="new-chat-btn" type="button">
+          <i data-lucide="plus"></i>
+          <span>New Chat</span>
+        </button>
+
+        <div class="search-box">
+          <i data-lucide="search" class="search-icon"></i>
+          <input
+            id="searchConversations"
+            type="text"
+            placeholder="Search conversations..."
+            aria-label="Search conversations"
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="sidebar-section-label">Previous conversations</div>
+      <nav id="conversationList" class="conversation-list" aria-label="Conversation history">
+        <!-- Populated dynamically by chat.js -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="settingsBtn" class="sidebar-footer-btn" type="button">
+          <i data-lucide="settings"></i>
+          <span>Settings</span>
+        </button>
+        <a href="/admin/login" class="sidebar-footer-btn">
+          <i data-lucide="shield-check"></i>
+          <span>Admin Login</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <div class="chat-header-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Open sidebar">
+            <i data-lucide="panel-left"></i>
+          </button>
+          <div class="header-title-wrap">
+            <h1 id="activeChatTitle" class="chat-title">New Conversation</h1>
+            <span class="sample-badge" title="Demonstration dataset for Greenfield Institute of Technology &amp; Management">Sample Data</span>
+          </div>
+        </div>
+        <div class="chat-header-right">
+          <button id="themeToggleBtn" class="icon-btn" type="button" title="Toggle light/dark mode" aria-label="Toggle theme">
+            <i data-lucide="moon" id="themeIcon"></i>
+          </button>
+          <button id="clearChatBtn" class="clear-chat-btn" type="button" title="Clear current conversation">
+            <i data-lucide="trash-2"></i>
+            <span>Clear conversation</span>
+          </button>
+        </div>
+      </header>
+
+      <section id="chatScrollArea" class="chat-scroll-area" aria-live="polite">
+        <!-- Welcome State -->
+        <div id="welcomeScreen" class="welcome-screen">
+          <div class="welcome-badge">
+            <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="CampusAI" width="40" height="40" />
+          </div>
+          <h2 class="welcome-title">How can I help you today?</h2>
+          <p class="welcome-subtitle">
+            Ask anything about <strong>{{ college_name }}</strong> — admissions, courses,
+            fee structure, scholarships, hostels, placements, exams, or campus facilities.
+          </p>
+
+          <div class="suggested-grid" id="suggestedQuestionsGrid">
+            {% for q in suggested_questions %}
+            <button type="button" class="suggested-card" data-question="{{ q }}">
+              <span class="suggested-text">{{ q }}</span>
+              <i data-lucide="arrow-up-right" class="suggested-arrow"></i>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+
+        <!-- Messages Container -->
+        <div id="messagesContainer" class="messages-container hidden"></div>
+      </section>
+
+      <!-- Bottom Input Area -->
+      <footer class="chat-input-wrapper">
+        <form id="chatForm" class="chat-input-box" novalidate>
+          <textarea
+            id="messageInput"
+            rows="1"
+            maxlength="1000"
+            placeholder="Ask a question about admissions, courses, fees, hostels..."
+            aria-label="Message input"
+          ></textarea>
+          <div class="input-actions">
+            <button
+              id="micBtn"
+              class="icon-btn mic-btn"
+              type="button"
+              title="Voice input"
+              aria-label="Voice input"
+            >
+              <i data-lucide="mic"></i>
+            </button>
+            <button
+              id="sendBtn"
+              class="send-btn"
+              type="submit"
+              title="Send message"
+              aria-label="Send message"
+              disabled
+            >
+              <i data-lucide="arrow-up"></i>
+            </button>
+          </div>
+        </form>
+        <p class="input-hint">
+          Press <kbd>Enter</kbd> to send, <kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line.
+          Demonstration answers are based on sample college data.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settingsTitle">Settings</h2>
+        <button id="closeSettingsBtn" class="icon-btn" type="button" aria-label="Close settings">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="setting-row">
+          <div>
+            <div class="setting-label">Appearance</div>
+            <div class="setting-desc">Switch between light and dark interface themes.</div>
+          </div>
+          <select id="themeSelect" class="setting-select" aria-label="Theme selection">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-label">AI Model</div>
+            <div class="setting-desc">Local Sentence Transformer (all-MiniLM-L6-v2) + NLTK preprocessing.</div>
+          </div>
+          <span class="status-pill">Local Offline</span>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-label">Dataset Notice</div>
+            <div class="setting-desc">All college figures, contacts, and schedules are sample demonstration data.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
