@@ -136,8 +136,17 @@ waitress-serve --host=0.0.0.0 --port=5000 --call app:create_app
 ```
 ```bash
 # Linux (Gunicorn)
-gunicorn -w 2 -b 0.0.0.0:5000 "app:create_app()"
+gunicorn -w 1 --threads 4 --timeout 120 -b 0.0.0.0:5000 "app:create_app()"
 ```
+
+### Cloud Deployment on Railway (Docker)
+The repository includes [Dockerfile](Dockerfile), [.dockerignore](.dockerignore), and [railway.toml](railway.toml) configured with CPU-only PyTorch and pre-cached `all-MiniLM-L6-v2` + NLTK models:
+1. Create a new project on **Railway** → **Deploy from GitHub repo** → select `gagan-builds/CampusAI`.
+2. In **Variables**, set:
+   - `SECRET_KEY` (a strong random string)
+   - `DEFAULT_ADMIN_USERNAME` and `DEFAULT_ADMIN_PASSWORD` (your chosen admin login)
+3. *(Optional for persistent SQLite across redeploys)* Attach a Railway **Volume** mounted at `/app/database` and set `DATABASE_PATH=/app/database/chatbot.db`.
+4. Ensure your Railway plan/service has at least **1–2 GB RAM** for PyTorch + `all-MiniLM-L6-v2`. Railway will build the Docker image and probe `/api/health` automatically.
 
 ## 10. How to Add a New FAQ
 

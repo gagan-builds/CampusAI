@@ -1,0 +1,11 @@
+.venv/
+venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+database/*.db
+models/*.npy
+models/embeddings_meta.json
+models/nltk_data/

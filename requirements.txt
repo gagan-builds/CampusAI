@@ -2,6 +2,7 @@
 Flask>=3.0.0
 Werkzeug>=3.0.0
 waitress>=3.0.0
+gunicorn>=22.0.0; sys_platform != 'win32'
 python-dotenv>=1.0.0
 
 # AI / NLP & Machine Learning
